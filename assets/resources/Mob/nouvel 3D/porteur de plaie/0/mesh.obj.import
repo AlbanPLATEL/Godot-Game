@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://2ogrd4m5cig0"
+path="res://.godot/imported/mesh.obj-63e73c83b1cb8f898c1b3d91d2a0b87c.mesh"
+
+[deps]
+
+files=["res://.godot/imported/mesh.obj-63e73c83b1cb8f898c1b3d91d2a0b87c.mesh"]
+
+source_file="res://assets/resources/Mob/nouvel 3D/porteur de plaie/0/mesh.obj"
+dest_files=["res://.godot/imported/mesh.obj-63e73c83b1cb8f898c1b3d91d2a0b87c.mesh", "res://.godot/imported/mesh.obj-63e73c83b1cb8f898c1b3d91d2a0b87c.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

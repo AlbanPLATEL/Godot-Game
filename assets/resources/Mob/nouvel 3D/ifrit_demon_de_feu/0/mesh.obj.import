@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dxxrir3ju28b6"
+path="res://.godot/imported/mesh.obj-838ef7bd3e45e54e13e867801566940d.mesh"
+
+[deps]
+
+files=["res://.godot/imported/mesh.obj-838ef7bd3e45e54e13e867801566940d.mesh"]
+
+source_file="res://assets/resources/Mob/nouvel 3D/ifrit_demon_de_feu/0/mesh.obj"
+dest_files=["res://.godot/imported/mesh.obj-838ef7bd3e45e54e13e867801566940d.mesh", "res://.godot/imported/mesh.obj-838ef7bd3e45e54e13e867801566940d.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

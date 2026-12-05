@@ -1,0 +1,63 @@
+{
+  "skills": [
+    {"id":"pyr_1","name":"Braise","target":"ENEMY","multiplier":1.0,"hits":1,"cooldown":0},
+    {"id":"pyr_2","name":"Lance de cendres","target":"ENEMY","multiplier":2.6,"hits":1,"cooldown":3,"ignoreDefense":true},
+    {"id":"pyr_3","name":"Pluie ardente","target":"ALL_ENEMIES","multiplier":1.3,"hits":1,"cooldown":4,
+      "effects":[{"type":"DEF_DOWN","value":20,"duration":2,"chance":50}]},
+
+    {"id":"cen_1","name":"Étincelle","target":"ENEMY","multiplier":1.0,"hits":1,"cooldown":0},
+    {"id":"cen_2","name":"Ferveur","target":"ALL_ALLIES","multiplier":0,"cooldown":4,
+      "effects":[{"type":"ATK_UP","value":30,"duration":3,"chance":100}]},
+    {"id":"cen_3","name":"Souffle du phénix","target":"ALLY","multiplier":0,"cooldown":5,"heal":40},
+
+    {"id":"mar_1","name":"Jet","target":"ENEMY","multiplier":1.0,"hits":1,"cooldown":0},
+    {"id":"mar_2","name":"Vague apaisante","target":"ALL_ALLIES","multiplier":0,"cooldown":4,"heal":25},
+    {"id":"mar_3","name":"Brume protectrice","target":"ALL_ALLIES","multiplier":0,"cooldown":5,
+      "effects":[{"type":"SHIELD","value":15,"duration":3,"chance":100}]},
+
+    {"id":"aby_1","name":"Coup de carapace","target":"ENEMY","multiplier":1.1,"hits":1,"cooldown":0},
+    {"id":"aby_2","name":"Choc de pression","target":"ENEMY","multiplier":1.6,"hits":1,"cooldown":3,
+      "effects":[{"type":"STUN","value":0,"duration":1,"chance":60}]},
+    {"id":"aby_3","name":"Mur d'eau","target":"SELF","multiplier":0,"cooldown":5,
+      "effects":[{"type":"SHIELD","value":35,"duration":3,"chance":100},
+                 {"type":"DEF_UP","value":40,"duration":3,"chance":100},
+                 {"type":"COUNTER","value":60,"duration":3,"chance":100}]},
+
+    {"id":"zep_1","name":"Lame d'air","target":"ENEMY","multiplier":1.0,"hits":1,"cooldown":0},
+    {"id":"zep_2","name":"Tempête","target":"ALL_ENEMIES","multiplier":1.2,"hits":1,"cooldown":4,"atb":-20},
+    {"id":"zep_3","name":"Danse du vent","target":"ALL_ALLIES","multiplier":0,"cooldown":5,"atb":15,
+      "effects":[{"type":"SPD_UP","value":25,"duration":3,"chance":100}]},
+
+    {"id":"bou_1","name":"Dard","target":"ENEMY","multiplier":1.0,"hits":1,"cooldown":0},
+    {"id":"bou_2","name":"Toxine","target":"ENEMY","multiplier":1.2,"hits":1,"cooldown":3,
+      "effects":[{"type":"POISON","value":6,"duration":3,"chance":80}]},
+    {"id":"bou_3","name":"Nuée","target":"ENEMY","multiplier":0.9,"hits":3,"cooldown":3},
+
+    {"id":"aur_1","name":"Rayon","target":"ENEMY","multiplier":1.0,"hits":1,"cooldown":0},
+    {"id":"aur_2","name":"Jugement","target":"ENEMY","multiplier":2.4,"hits":1,"cooldown":3,"ignoreDefense":true},
+    {"id":"aur_3","name":"Bénédiction","target":"ALL_ALLIES","multiplier":0,"cooldown":5,
+      "effects":[{"type":"IMMUNITY","value":0,"duration":2,"chance":100},
+                 {"type":"HEAL_OVER_TIME","value":8,"duration":3,"chance":100}]},
+
+    {"id":"noc_1","name":"Griffe","target":"ENEMY","multiplier":1.0,"hits":1,"cooldown":0},
+    {"id":"noc_2","name":"Cauchemar","target":"ENEMY","multiplier":1.4,"hits":1,"cooldown":4,
+      "effects":[{"type":"SLEEP","value":0,"duration":1,"chance":60}]},
+    {"id":"noc_3","name":"Éclipse","target":"ALL_ENEMIES","multiplier":1.3,"hits":1,"cooldown":4,
+      "effects":[{"type":"HEAL_BLOCK","value":0,"duration":2,"chance":60},
+                 {"type":"ATK_DOWN","value":25,"duration":2,"chance":50}]},
+
+    {"id":"col_1","name":"Poing de braise","target":"ENEMY","multiplier":1.2,"hits":1,"cooldown":0},
+    {"id":"col_2","name":"Séisme ardent","target":"ALL_ENEMIES","multiplier":1.2,"hits":1,"cooldown":4,
+      "effects":[{"type":"STUN","value":0,"duration":1,"chance":35}]},
+    {"id":"col_3","name":"Rage du colosse","target":"SELF","multiplier":0,"cooldown":5,
+      "effects":[{"type":"ATK_UP","value":40,"duration":3,"chance":100},
+                 {"type":"COUNTER","value":70,"duration":3,"chance":100}]},
+
+    {"id":"mat_1","name":"Crochet","target":"ENEMY","multiplier":1.1,"hits":1,"cooldown":0},
+    {"id":"mat_2","name":"Spores","target":"ALL_ENEMIES","multiplier":0.8,"hits":1,"cooldown":4,
+      "effects":[{"type":"POISON","value":4,"duration":3,"chance":70}]},
+    {"id":"mat_3","name":"Cocon","target":"SELF","multiplier":0,"cooldown":5,
+      "effects":[{"type":"SHIELD","value":25,"duration":3,"chance":100},
+                 {"type":"HEAL_OVER_TIME","value":10,"duration":3,"chance":100}]}
+  ]
+}

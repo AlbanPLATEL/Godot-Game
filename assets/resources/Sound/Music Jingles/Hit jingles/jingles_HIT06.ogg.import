@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cc51qprxw1cpc"
+path="res://.godot/imported/jingles_HIT06.ogg-4365c1d599cb28236ba8997ffab3c95f.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/resources/Sound/Music Jingles/Hit jingles/jingles_HIT06.ogg"
+dest_files=["res://.godot/imported/jingles_HIT06.ogg-4365c1d599cb28236ba8997ffab3c95f.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

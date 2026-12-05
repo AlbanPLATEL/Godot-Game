@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dpq3femnwb0ga"
+path="res://.godot/imported/scratch_002.ogg-a45ef416346d12cea8be9a219f719319.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/resources/Sound/Interface Audio/scratch_002.ogg"
+dest_files=["res://.godot/imported/scratch_002.ogg-a45ef416346d12cea8be9a219f719319.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

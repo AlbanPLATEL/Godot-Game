@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://d4arsthqstkdg"
+path="res://.godot/imported/close_001.ogg-f9d12f4d5a7b5087e404d2886d7c8ada.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/resources/Sound/Interface Audio/close_001.ogg"
+dest_files=["res://.godot/imported/close_001.ogg-f9d12f4d5a7b5087e404d2886d7c8ada.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

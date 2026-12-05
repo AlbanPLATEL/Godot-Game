@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cjdgl8j6amrow"
+path="res://.godot/imported/footstep_snow_004.ogg-24b57b95d5f6afd8fc6b844ad9ef3286.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/resources/Sound/Impact Sound/footstep_snow_004.ogg"
+dest_files=["res://.godot/imported/footstep_snow_004.ogg-24b57b95d5f6afd8fc6b844ad9ef3286.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

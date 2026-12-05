@@ -1,0 +1,16 @@
+{
+  "levelScaling": 1.12,
+  "bossHpFactor": 2.0,
+  "levels": [
+    {"planetId":1,"level":1,"waves":[["limon","cendreux"],["sporelet","limon"],["cendreux"]],"boss":"matriarche","rewards":{"gold":100,"xp":50}},
+    {"planetId":1,"level":2,"waves":[["limon","limon"],["cendreux","sporelet","limon"],["sporelet","cendreux"]],"boss":"colosse","rewards":{"gold":120,"xp":60}},
+    {"planetId":1,"level":3,"waves":[["cendreux","sporelet","limon"],["limon","limon","cendreux"],["sporelet","sporelet"]],"boss":"matriarche","rewards":{"gold":140,"xp":70}},
+    {"planetId":1,"level":4,"waves":[["cendreux","cendreux","sporelet"],["limon","sporelet","cendreux"],["limon","sporelet"]],"boss":"colosse","rewards":{"gold":160,"xp":80}},
+    {"planetId":1,"level":5,"waves":[["sporelet","limon","cendreux","limon"],["cendreux","cendreux","sporelet"],["limon","cendreux"]],"boss":"matriarche","rewards":{"gold":180,"xp":90}},
+    {"planetId":1,"level":6,"waves":[["limon","cendreux","sporelet","cendreux"],["bourrasque","limon","cendreux"],["abyssal","sporelet"]],"boss":"colosse","rewards":{"gold":200,"xp":100}},
+    {"planetId":1,"level":7,"waves":[["sporelet","cendreux","limon","sporelet"],["zephyra","cendreux","limon"],["pyrrhos","maree"]],"boss":"matriarche","rewards":{"gold":220,"xp":110}},
+    {"planetId":1,"level":8,"waves":[["cendreux","cendreux","cendreux","cendreux"],["noctis","sporelet","limon","limon"],["aurelys","zephyra"]],"boss":"colosse","rewards":{"gold":240,"xp":120}},
+    {"planetId":1,"level":9,"waves":[["limon","limon","cendreux","sporelet"],["abyssal","pyrrhos","bourrasque"],["noctis","aurelys"]],"boss":"matriarche","rewards":{"gold":260,"xp":130}},
+    {"planetId":1,"level":10,"waves":[["pyrrhos","zephyra","maree","limon"],["abyssal","noctis","aurelys"],["bourrasque","cendreux"]],"boss":"colosse","rewards":{"gold":300,"xp":150}}
+  ]
+}

@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://b51bgrggvce4p"
+path="res://.godot/imported/mesh.obj-6b9130d9bd3f7a5b32b23c70be515707.mesh"
+
+[deps]
+
+files=["res://.godot/imported/mesh.obj-6b9130d9bd3f7a5b32b23c70be515707.mesh"]
+
+source_file="res://assets/resources/Mob/nouvel 3D/pégase/0/mesh.obj"
+dest_files=["res://.godot/imported/mesh.obj-6b9130d9bd3f7a5b32b23c70be515707.mesh", "res://.godot/imported/mesh.obj-6b9130d9bd3f7a5b32b23c70be515707.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

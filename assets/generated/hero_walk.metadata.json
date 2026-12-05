@@ -1,0 +1,58 @@
+{
+	"animation_name": "walking_forward_natural_walk_cycle",
+	"animation_style": "",
+	"animation_type": "walking forward, natural walk cycle",
+	"columns": 6,
+	"directions": [],
+	"frame_count": 6,
+	"frame_height": 286,
+	"frame_paths": [],
+	"frame_regions": [
+		{
+			"h": 286,
+			"w": 244,
+			"x": 0,
+			"y": 0
+		},
+		{
+			"h": 286,
+			"w": 244,
+			"x": 244,
+			"y": 0
+		},
+		{
+			"h": 286,
+			"w": 244,
+			"x": 488,
+			"y": 0
+		},
+		{
+			"h": 286,
+			"w": 244,
+			"x": 732,
+			"y": 0
+		},
+		{
+			"h": 286,
+			"w": 244,
+			"x": 976,
+			"y": 0
+		},
+		{
+			"h": 286,
+			"w": 244,
+			"x": 1220,
+			"y": 0
+		}
+	],
+	"frame_width": 244,
+	"name": "hero_walk",
+	"prompt": "walking forward, natural walk cycle",
+	"rows": 1,
+	"source_image": "res://assets/generated/hero_base.png",
+	"source_tool": "animate_sprite",
+	"spritesheet_height": 286,
+	"spritesheet_path": "res://assets/generated/hero_walk.png",
+	"spritesheet_width": 1464,
+	"type": "animation"
+}

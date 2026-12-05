@@ -1,0 +1,358 @@
+{
+  "oeufs": [
+    {
+      "desc": "Un œuf mystérieux à faire éclore.",
+      "icon": "res://assets/generated/alchemist_items/oeufs_oeuf_de_foret.png",
+      "name": "Œuf de forêt",
+      "price": 300.0
+    },
+    {
+      "desc": "Un œuf mystérieux à faire éclore.",
+      "icon": "res://assets/generated/alchemist_items/oeufs_oeuf_marin.png",
+      "name": "Œuf marin",
+      "price": 300.0
+    },
+    {
+      "desc": "Un œuf mystérieux à faire éclore.",
+      "icon": "res://assets/generated/alchemist_items/oeufs_oeuf_de_terre.png",
+      "name": "Œuf de terre",
+      "price": 300.0
+    },
+    {
+      "desc": "Un œuf mystérieux à faire éclore.",
+      "icon": "res://assets/generated/alchemist_items/oeufs_oeuf_electrique.png",
+      "name": "Œuf électrique",
+      "price": 800.0
+    },
+    {
+      "desc": "Un œuf mystérieux à faire éclore.",
+      "icon": "res://assets/generated/alchemist_items/oeufs_oeuf_d_ombre.png",
+      "name": "Œuf d'ombre",
+      "price": 800.0
+    },
+    {
+      "desc": "Un œuf mystérieux à faire éclore.",
+      "icon": "res://assets/generated/alchemist_items/oeufs_oeuf_de_dragon_de_feu.png",
+      "name": "Œuf de dragon de feu",
+      "price": 1500.0
+    },
+    {
+      "desc": "Un œuf mystérieux à faire éclore.",
+      "icon": "res://assets/generated/alchemist_items/oeufs_oeuf_de_dragon_de_glace.png",
+      "name": "Œuf de dragon de glace",
+      "price": 1500.0
+    },
+    {
+      "desc": "Un œuf mystérieux à faire éclore.",
+      "icon": "res://assets/generated/alchemist_items/oeufs_oeuf_d_obsidienne.png",
+      "name": "Œuf d'obsidienne",
+      "price": 2500.0
+    },
+    {
+      "desc": "Un œuf mystérieux à faire éclore.",
+      "icon": "res://assets/generated/alchemist_items/oeufs_oeuf_celeste.png",
+      "name": "Œuf céleste",
+      "price": 3000.0
+    },
+    {
+      "desc": "Un œuf mystérieux à faire éclore.",
+      "icon": "res://assets/generated/alchemist_items/oeufs_oeuf_ancien_legendaire.png",
+      "name": "Œuf ancien légendaire",
+      "price": 10000.0
+    }
+  ],
+  "potions": [
+    {
+      "desc": "Restaure 50 PV.",
+      "icon": "res://assets/generated/alchemist_items/potions_potion_de_soin.png",
+      "name": "Potion de soin",
+      "price": 50.0
+    },
+    {
+      "desc": "Restaure 60 PM.",
+      "icon": "res://assets/generated/alchemist_items/potions_potion_de_mana.png",
+      "name": "Potion de mana",
+      "price": 60.0
+    },
+    {
+      "desc": "Restaure la vie et le mana.",
+      "icon": "res://assets/generated/alchemist_items/potions_elixir.png",
+      "name": "Élixir",
+      "price": 150.0
+    },
+    {
+      "desc": "Augmente les dégâts de 10 % pendant 60 s.",
+      "icon": "res://assets/generated/alchemist_items/potions_potion_de_force.png",
+      "name": "Potion de force",
+      "price": 200.0
+    },
+    {
+      "desc": "Augmente la vitesse de déplacement de 20 % pendant 60 s.",
+      "icon": "res://assets/generated/alchemist_items/potions_potion_de_vitesse.png",
+      "name": "Potion de vitesse",
+      "price": 200.0
+    }
+  ],
+  "runes": [
+    {
+      "desc": "Une émeraude sombre aux reflets toxiques gouttant de venin. Inflige un poison cumulable à chaque frappe (jusqu'à 5 charges).",
+      "icon": "res://assets/generated/alchemist_items/autres_rune_de_poison.png",
+      "name": "Rune de poison",
+      "price": 800.0
+    },
+    {
+      "desc": "Rune élémentaire à sertir sur une arme.",
+      "icon": "res://assets/generated/alchemist_items/autres_rune_du_vent.png",
+      "name": "Rune du vent",
+      "price": 800.0
+    },
+    {
+      "desc": "Un éclat de rubis incandescent entouré de flammes dansantes. Brûle l'ennemi à chaque frappe (dégâts sur la durée).",
+      "icon": "res://assets/generated/alchemist_items/autres_rune_de_feu.png",
+      "name": "Rune de feu",
+      "price": 900.0
+    },
+    {
+      "desc": "Une pierre topaze transpercée d'un éclair jaune vif crépitant. +10 % de critique ; un critique peut frapper un second ennemi en chaîne.",
+      "icon": "res://assets/generated/alchemist_items/autres_rune_de_foudre.png",
+      "name": "Rune de foudre",
+      "price": 900.0
+    },
+    {
+      "desc": "Un cristal de saphir pur sculpté en flocon pointu, émettant une brume givrante. Ralentit la cible : sa jauge d'action recule et elle agit plus lentement.",
+      "icon": "res://assets/generated/alchemist_items/autres_rune_de_givre.png",
+      "name": "Rune de givre",
+      "price": 900.0
+    },
+    {
+      "desc": "Rune élémentaire à sertir sur une arme.",
+      "icon": "res://assets/generated/alchemist_items/autres_rune_stellaire.png",
+      "name": "Rune stellaire",
+      "price": 1200.0
+    },
+    {
+      "desc": "Rune élémentaire à sertir sur une arme.",
+      "icon": "res://assets/generated/alchemist_items/autres_rune_vampirique.png",
+      "name": "Rune vampirique",
+      "price": 1300.0
+    },
+    {
+      "desc": "Rune élémentaire à sertir sur une arme.",
+      "icon": "res://assets/generated/alchemist_items/autres_rune_des_abysses.png",
+      "name": "Rune des abysses",
+      "price": 1400.0
+    },
+    {
+      "desc": "Rune élémentaire à sertir sur une arme.",
+      "icon": "res://assets/generated/alchemist_items/autres_rune_du_neant.png",
+      "name": "Rune du néant",
+      "price": 1400.0
+    },
+    {
+      "desc": "Rune élémentaire à sertir sur une arme.",
+      "icon": "res://assets/generated/alchemist_items/autres_rune_celeste.png",
+      "name": "Rune céleste",
+      "price": 1600.0
+    }
+  ],
+  "utilitaires": [
+    {
+      "desc": "Ingrédient d'alchimie.",
+      "icon": "res://assets/generated/alchemist_items/autres_fiole_en_verre_vide.png",
+      "name": "Fiole en verre vide",
+      "price": 15.0
+    },
+    {
+      "desc": "Ingrédient d'alchimie.",
+      "icon": "res://assets/generated/alchemist_items/autres_herbe_medicinale.png",
+      "name": "Herbe médicinale",
+      "price": 20.0
+    },
+    {
+      "desc": "Lingot prêt pour la forge.",
+      "icon": "res://assets/generated/alchemist_items/autres_lingot_de_fer.png",
+      "name": "Lingot de fer",
+      "price": 75.0
+    },
+    {
+      "desc": "Ouvre un coffre ou une porte verrouillée du village.",
+      "icon": "res://assets/generated/alchemist_items/autres_cle_n_1.png",
+      "name": "Clé de la chapelle",
+      "price": 100.0
+    },
+    {
+      "desc": "Ouvre un coffre ou une porte verrouillée du village.",
+      "icon": "res://assets/generated/alchemist_items/autres_cle_n_2.png",
+      "name": "Clé du grenier",
+      "price": 150.0
+    },
+    {
+      "desc": "Lingot prêt pour la forge.",
+      "icon": "res://assets/generated/alchemist_items/autres_lingot_de_cuivre.png",
+      "name": "Lingot de cuivre",
+      "price": 150.0
+    },
+    {
+      "desc": "Ouvre un coffre ou une porte verrouillée du village.",
+      "icon": "res://assets/generated/alchemist_items/autres_cle_n_3.png",
+      "name": "Clé du coffre",
+      "price": 250.0
+    },
+    {
+      "desc": "Ouvre un coffre ou une porte verrouillée du village.",
+      "icon": "res://assets/generated/alchemist_items/autres_cle_n_4.png",
+      "name": "Clé de la cave",
+      "price": 400.0
+    },
+    {
+      "desc": "Lingot prêt pour la forge.",
+      "icon": "res://assets/generated/alchemist_items/autres_lingot_d_or.png",
+      "name": "Lingot d'or",
+      "price": 400.0
+    },
+    {
+      "desc": "Ouvre un coffre ou une porte verrouillée du village.",
+      "icon": "res://assets/generated/alchemist_items/autres_cle_n_5.png",
+      "name": "Clé de la tour",
+      "price": 600.0
+    },
+    {
+      "desc": "Minéral rare pour la forge.",
+      "icon": "res://assets/generated/alchemist_items/autres_fragment_de_gravite_01.png",
+      "name": "Fragment de gravité 01",
+      "price": 800.0
+    },
+    {
+      "desc": "Minéral rare pour la forge.",
+      "icon": "res://assets/generated/alchemist_items/autres_fragment_de_gravite_02.png",
+      "name": "Fragment de gravité 02",
+      "price": 800.0
+    },
+    {
+      "desc": "Minéral rare pour la forge.",
+      "icon": "res://assets/generated/alchemist_items/autres_fragment_de_gravite_03.png",
+      "name": "Fragment de gravité 03",
+      "price": 800.0
+    },
+    {
+      "desc": "Minéral rare pour la forge.",
+      "icon": "res://assets/generated/alchemist_items/autres_fragment_de_gravite_04.png",
+      "name": "Fragment de gravité 04",
+      "price": 800.0
+    },
+    {
+      "desc": "Minéral rare pour la forge.",
+      "icon": "res://assets/generated/alchemist_items/autres_fragment_de_gravite_05.png",
+      "name": "Fragment de gravité 05",
+      "price": 800.0
+    },
+    {
+      "desc": "Minéral rare pour la forge.",
+      "icon": "res://assets/generated/alchemist_items/autres_fragment_de_gravite_06.png",
+      "name": "Fragment de gravité 06",
+      "price": 800.0
+    },
+    {
+      "desc": "Minéral rare pour la forge.",
+      "icon": "res://assets/generated/alchemist_items/autres_fragment_de_gravite_07.png",
+      "name": "Fragment de gravité 07",
+      "price": 800.0
+    },
+    {
+      "desc": "Minéral rare pour la forge.",
+      "icon": "res://assets/generated/alchemist_items/autres_fragment_de_gravite_08.png",
+      "name": "Fragment de gravité 08",
+      "price": 800.0
+    },
+    {
+      "desc": "Minéral rare pour la forge.",
+      "icon": "res://assets/generated/alchemist_items/autres_fragment_de_gravite_09.png",
+      "name": "Fragment de gravité 09",
+      "price": 800.0
+    },
+    {
+      "desc": "Minéral rare pour la forge.",
+      "icon": "res://assets/generated/alchemist_items/autres_fragment_de_gravite_10.png",
+      "name": "Fragment de gravité 10",
+      "price": 800.0
+    },
+    {
+      "desc": "Ouvre un coffre ou une porte verrouillée du village.",
+      "icon": "res://assets/generated/alchemist_items/autres_cle_n_6.png",
+      "name": "Clé du donjon",
+      "price": 900.0
+    },
+    {
+      "desc": "Minéral rare pour la forge.",
+      "icon": "res://assets/generated/alchemist_items/autres_fragment_d_adamantine.png",
+      "name": "Fragment d'adamantine",
+      "price": 1200.0
+    },
+    {
+      "desc": "Ouvre un coffre ou une porte verrouillée du village.",
+      "icon": "res://assets/generated/alchemist_items/autres_cle_n_7.png",
+      "name": "Clé des sceaux",
+      "price": 1300.0
+    },
+    {
+      "desc": "Minéral rare pour la forge.",
+      "icon": "res://assets/generated/alchemist_items/autres_cristal_d_etherium.png",
+      "name": "Cristal d'étherium",
+      "price": 1500.0
+    },
+    {
+      "desc": "Minéral rare pour la forge.",
+      "icon": "res://assets/generated/alchemist_items/autres_poussiere_astrale.png",
+      "name": "Poussière astrale",
+      "price": 1500.0
+    },
+    {
+      "desc": "Ouvre un coffre ou une porte verrouillée du village.",
+      "icon": "res://assets/generated/alchemist_items/autres_cle_n_8.png",
+      "name": "Clé de l'horizon",
+      "price": 1800.0
+    },
+    {
+      "desc": "Gemme précieuse, très recherchée des forgerons.",
+      "icon": "res://assets/generated/alchemist_items/autres_eclat_de_diamant.png",
+      "name": "Éclat de diamant",
+      "price": 1800.0
+    },
+    {
+      "desc": "Minéral rare pour la forge.",
+      "icon": "res://assets/generated/alchemist_items/autres_fragment_de_galactite.png",
+      "name": "Fragment de galactite",
+      "price": 2000.0
+    },
+    {
+      "desc": "Gemme précieuse, très recherchée des forgerons.",
+      "icon": "res://assets/generated/alchemist_items/autres_rubis.png",
+      "name": "Rubis",
+      "price": 2200.0
+    },
+    {
+      "desc": "Ouvre un coffre ou une porte verrouillée du village.",
+      "icon": "res://assets/generated/alchemist_items/autres_cle_n_9.png",
+      "name": "Clé céleste",
+      "price": 2500.0
+    },
+    {
+      "desc": "Minéral rare pour la forge.",
+      "icon": "res://assets/generated/alchemist_items/autres_alliage_de_nerarium.png",
+      "name": "Alliage de nerarium",
+      "price": 2500.0
+    },
+    {
+      "desc": "Minéral rare pour la forge.",
+      "icon": "res://assets/generated/alchemist_items/autres_cristal_de_sinaris.png",
+      "name": "Cristal de sinaris",
+      "price": 3000.0
+    },
+    {
+      "desc": "Minéral rare pour la forge.",
+      "icon": "res://assets/generated/alchemist_items/autres_noyau_infernal.png",
+      "name": "Noyau infernal",
+      "price": 4000.0
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dw74iam6h4xbw"
+path="res://.godot/imported/mesh.obj-d2e19e4e29c46e762997e99aa85fad1e.mesh"
+
+[deps]
+
+files=["res://.godot/imported/mesh.obj-d2e19e4e29c46e762997e99aa85fad1e.mesh"]
+
+source_file="res://assets/resources/Mob/nouvel 3D/myconide protecteur/0/mesh.obj"
+dest_files=["res://.godot/imported/mesh.obj-d2e19e4e29c46e762997e99aa85fad1e.mesh", "res://.godot/imported/mesh.obj-d2e19e4e29c46e762997e99aa85fad1e.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

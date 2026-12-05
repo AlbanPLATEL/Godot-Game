@@ -1,0 +1,592 @@
+{
+  "armes": [
+    {
+      "desc": "Augmente les dégâts de 3.",
+      "icon": "res://assets/generated/shop_items/armes_epee_en_bois.png",
+      "name": "Épée en bois",
+      "price": 20
+    },
+    {
+      "desc": "Augmente les dégâts de 6.",
+      "icon": "res://assets/generated/shop_items/armes_epee_en_cuir.png",
+      "name": "Épée en cuir",
+      "price": 35
+    },
+    {
+      "desc": "Augmente les dégâts de 13.",
+      "icon": "res://assets/generated/shop_items/armes_epee_en_cuivre.png",
+      "name": "Épée en cuivre",
+      "price": 75
+    },
+    {
+      "desc": "Augmente les dégâts de 25.",
+      "icon": "res://assets/generated/shop_items/armes_epee_en_fer.png",
+      "name": "Épée en fer",
+      "price": 150
+    },
+    {
+      "desc": "Augmente les dégâts de 67.",
+      "icon": "res://assets/generated/shop_items/armes_epee_en_or.png",
+      "name": "Épée en or",
+      "price": 400
+    },
+    {
+      "desc": "Augmente les dégâts de 150.",
+      "icon": "res://assets/generated/shop_items/armes_epee_en_adamantine.png",
+      "name": "Épée en adamantine",
+      "price": 900
+    },
+    {
+      "desc": "Augmente les dégâts de 267.",
+      "icon": "res://assets/generated/shop_items/armes_epee_en_diamant.png",
+      "name": "Épée en diamant",
+      "price": 1600
+    },
+    {
+      "desc": "Augmente les dégâts de 467.",
+      "icon": "res://assets/generated/shop_items/armes_epee_en_etherium.png",
+      "name": "Épée en etherium",
+      "price": 2800
+    },
+    {
+      "desc": "Augmente les dégâts de 700.",
+      "icon": "res://assets/generated/shop_items/armes_epee_en_galactite.png",
+      "name": "Épée en galactite",
+      "price": 4200
+    },
+    {
+      "desc": "Augmente les dégâts de 1000.",
+      "icon": "res://assets/generated/shop_items/armes_epee_en_sinaris.png",
+      "name": "Épée en sinaris",
+      "price": 6000
+    },
+    {
+      "desc": "Augmente les dégâts de 1417.",
+      "icon": "res://assets/generated/shop_items/armes_epee_en_nerarium.png",
+      "name": "Épée en nerarium",
+      "price": 8500
+    },
+    {
+      "desc": "Augmente les dégâts de 2000.",
+      "icon": "res://assets/generated/shop_items/armes_epee_astrale.png",
+      "name": "Épée astrale",
+      "price": 12000
+    },
+    {
+      "desc": "Augmente les dégâts de 3333.",
+      "icon": "res://assets/generated/shop_items/armes_epee_des_cieux.png",
+      "name": "Épée des cieux",
+      "price": 20000
+    },
+    {
+      "desc": "Augmente les dégâts de 5000.",
+      "icon": "res://assets/generated/shop_items/armes_epee_des_enfers.png",
+      "name": "Épée des enfers",
+      "price": 30000
+    }
+  ],
+  "bottes": [
+    {
+      "desc": "Augmente la défense de 3.",
+      "icon": "res://assets/generated/shop_items/bottes_armure_bois_bottes.png",
+      "name": "Bottes en bois",
+      "price": 15
+    },
+    {
+      "desc": "Augmente la défense de 4.",
+      "icon": "res://assets/generated/shop_items/bottes_armure_cuir_bottes.png",
+      "name": "Bottes en cuir",
+      "price": 25
+    },
+    {
+      "desc": "Augmente la défense de 8.",
+      "icon": "res://assets/generated/shop_items/bottes_armure_cuivre_bottes.png",
+      "name": "Bottes en cuivre",
+      "price": 55
+    },
+    {
+      "desc": "Augmente la défense de 14.",
+      "icon": "res://assets/generated/shop_items/bottes_armure_fer_bottes.png",
+      "name": "Bottes en fer",
+      "price": 105
+    },
+    {
+      "desc": "Augmente la défense de 36.",
+      "icon": "res://assets/generated/shop_items/bottes_armure_or_bottes.png",
+      "name": "Bottes en or",
+      "price": 280
+    },
+    {
+      "desc": "Augmente la défense de 80.",
+      "icon": "res://assets/generated/shop_items/bottes_armure_adamantine_bottes.png",
+      "name": "Bottes en adamantine",
+      "price": 630
+    },
+    {
+      "desc": "Augmente la défense de 141.",
+      "icon": "res://assets/generated/shop_items/bottes_armure_diamant_bottes.png",
+      "name": "Bottes en diamant",
+      "price": 1120
+    },
+    {
+      "desc": "Augmente la défense de 246.",
+      "icon": "res://assets/generated/shop_items/bottes_armure_etherium_bottes.png",
+      "name": "Bottes en etherium",
+      "price": 1960
+    },
+    {
+      "desc": "Augmente la défense de 369.",
+      "icon": "res://assets/generated/shop_items/bottes_armure_galactite_bottes.png",
+      "name": "Bottes en galactite",
+      "price": 2940
+    },
+    {
+      "desc": "Augmente la défense de 526.",
+      "icon": "res://assets/generated/shop_items/bottes_armure_sinaris_bottes.png",
+      "name": "Bottes en sinaris",
+      "price": 4200
+    },
+    {
+      "desc": "Augmente la défense de 745.",
+      "icon": "res://assets/generated/shop_items/bottes_armure_nerarium_bottes.png",
+      "name": "Bottes en nerarium",
+      "price": 5950
+    },
+    {
+      "desc": "Augmente la défense de 1051.",
+      "icon": "res://assets/generated/shop_items/bottes_armure_astral_bottes.png",
+      "name": "Bottes astral",
+      "price": 8400
+    },
+    {
+      "desc": "Augmente la défense de 1751.",
+      "icon": "res://assets/generated/shop_items/bottes_armure_celestial_bottes.png",
+      "name": "Bottes des cieux",
+      "price": 14000
+    },
+    {
+      "desc": "Augmente la défense de 2626.",
+      "icon": "res://assets/generated/shop_items/bottes_armure_infernal_bottes.png",
+      "name": "Bottes des enfers",
+      "price": 21000
+    }
+  ],
+  "casques": [
+    {
+      "desc": "Augmente la défense de 2.",
+      "icon": "res://assets/generated/shop_items/casques_armure_bois_casque.png",
+      "name": "Casque en bois",
+      "price": 10
+    },
+    {
+      "desc": "Augmente la défense de 4.",
+      "icon": "res://assets/generated/shop_items/casques_armure_cuir_casque.png",
+      "name": "Casque en cuir",
+      "price": 20
+    },
+    {
+      "desc": "Augmente la défense de 6.",
+      "icon": "res://assets/generated/shop_items/casques_armure_cuivre_casque.png",
+      "name": "Casque en cuivre",
+      "price": 40
+    },
+    {
+      "desc": "Augmente la défense de 10.",
+      "icon": "res://assets/generated/shop_items/casques_armure_fer_casque.png",
+      "name": "Casque en fer",
+      "price": 75
+    },
+    {
+      "desc": "Augmente la défense de 26.",
+      "icon": "res://assets/generated/shop_items/casques_armure_or_casque.png",
+      "name": "Casque en or",
+      "price": 200
+    },
+    {
+      "desc": "Augmente la défense de 57.",
+      "icon": "res://assets/generated/shop_items/casques_armure_adamantine_casque.png",
+      "name": "Casque en adamantine",
+      "price": 450
+    },
+    {
+      "desc": "Augmente la défense de 101.",
+      "icon": "res://assets/generated/shop_items/casques_armure_diamant_casque.png",
+      "name": "Casque en diamant",
+      "price": 800
+    },
+    {
+      "desc": "Augmente la défense de 176.",
+      "icon": "res://assets/generated/shop_items/casques_armure_etherium_casque.png",
+      "name": "Casque en etherium",
+      "price": 1400
+    },
+    {
+      "desc": "Augmente la défense de 264.",
+      "icon": "res://assets/generated/shop_items/casques_armure_galactite_casque.png",
+      "name": "Casque en galactite",
+      "price": 2100
+    },
+    {
+      "desc": "Augmente la défense de 376.",
+      "icon": "res://assets/generated/shop_items/casques_armure_sinaris_casque.png",
+      "name": "Casque en sinaris",
+      "price": 3000
+    },
+    {
+      "desc": "Augmente la défense de 532.",
+      "icon": "res://assets/generated/shop_items/casques_armure_nerarium_casque.png",
+      "name": "Casque en nerarium",
+      "price": 4250
+    },
+    {
+      "desc": "Augmente la défense de 751.",
+      "icon": "res://assets/generated/shop_items/casques_armure_astral_casque.png",
+      "name": "Casque astral",
+      "price": 6000
+    },
+    {
+      "desc": "Augmente la défense de 1251.",
+      "icon": "res://assets/generated/shop_items/casques_armure_celestial_casque.png",
+      "name": "Casque des cieux",
+      "price": 10000
+    },
+    {
+      "desc": "Augmente la défense de 1876.",
+      "icon": "res://assets/generated/shop_items/casques_armure_infernal_casque.png",
+      "name": "Casque des enfers",
+      "price": 15000
+    }
+  ],
+  "jambieres": [
+    {
+      "desc": "Augmente la défense de 4.",
+      "icon": "res://assets/generated/shop_items/jambieres_armure_bois_jambieres_refaite.png",
+      "name": "Jambières en bois",
+      "price": 20
+    },
+    {
+      "desc": "Augmente la défense de 5.",
+      "icon": "res://assets/generated/shop_items/jambieres_armure_cuir_jambieres_refaite.png",
+      "name": "Jambières en cuir",
+      "price": 30
+    },
+    {
+      "desc": "Augmente la défense de 10.",
+      "icon": "res://assets/generated/shop_items/jambieres_armure_cuivre_jambieres_refaite.png",
+      "name": "Jambières en cuivre",
+      "price": 70
+    },
+    {
+      "desc": "Augmente la défense de 18.",
+      "icon": "res://assets/generated/shop_items/jambieres_armure_fer_jambieres_refaite.png",
+      "name": "Jambières en fer",
+      "price": 135
+    },
+    {
+      "desc": "Augmente la défense de 46.",
+      "icon": "res://assets/generated/shop_items/jambieres_armure_or_jambieres_refaite.png",
+      "name": "Jambières en or",
+      "price": 360
+    },
+    {
+      "desc": "Augmente la défense de 102.",
+      "icon": "res://assets/generated/shop_items/jambieres_armure_adamantine_jambieres_refaite.png",
+      "name": "Jambières en adamantine",
+      "price": 810
+    },
+    {
+      "desc": "Augmente la défense de 181.",
+      "icon": "res://assets/generated/shop_items/jambieres_armure_diamant_jambieres_refaite.png",
+      "name": "Jambières en diamant",
+      "price": 1440
+    },
+    {
+      "desc": "Augmente la défense de 316.",
+      "icon": "res://assets/generated/shop_items/jambieres_armure_etherium_jambieres_refaite.png",
+      "name": "Jambières en etherium",
+      "price": 2520
+    },
+    {
+      "desc": "Augmente la défense de 474.",
+      "icon": "res://assets/generated/shop_items/jambieres_armure_galactite_jambieres.png",
+      "name": "Jambières en galactite",
+      "price": 3780
+    },
+    {
+      "desc": "Augmente la défense de 676.",
+      "icon": "res://assets/generated/shop_items/jambieres_armure_sinaris_jambieres.png",
+      "name": "Jambières en sinaris",
+      "price": 5400
+    },
+    {
+      "desc": "Augmente la défense de 957.",
+      "icon": "res://assets/generated/shop_items/jambieres_armure_nerarium_jambieres.png",
+      "name": "Jambières en nerarium",
+      "price": 7650
+    },
+    {
+      "desc": "Augmente la défense de 1351.",
+      "icon": "res://assets/generated/shop_items/jambieres_armure_astral_jambieres.png",
+      "name": "Jambières astral",
+      "price": 10800
+    },
+    {
+      "desc": "Augmente la défense de 2251.",
+      "icon": "res://assets/generated/shop_items/jambieres_armure_celestial_jambieres.png",
+      "name": "Jambières des cieux",
+      "price": 18000
+    },
+    {
+      "desc": "Augmente la défense de 3376.",
+      "icon": "res://assets/generated/shop_items/jambieres_armure_infernal_jambieres.png",
+      "name": "Jambières des enfers",
+      "price": 27000
+    }
+  ],
+  "outils": [
+    {
+      "desc": "Outil de prospection : extrait des minerais plus rares.",
+      "icon": "res://assets/generated/shop_items/outils_pioche_bois.png",
+      "name": "Pioche en bois",
+      "price": 15
+    },
+    {
+      "desc": "Outil de prospection : extrait des minerais plus rares.",
+      "icon": "res://assets/generated/shop_items/outils_pioche_cuir.png",
+      "name": "Pioche en cuir",
+      "price": 25
+    },
+    {
+      "desc": "Outil de prospection : extrait des minerais plus rares.",
+      "icon": "res://assets/generated/shop_items/outils_pioche_cuivre.png",
+      "name": "Pioche en cuivre",
+      "price": 55
+    },
+    {
+      "desc": "Outil de prospection : extrait des minerais plus rares.",
+      "icon": "res://assets/generated/shop_items/outils_pioche_fer.png",
+      "name": "Pioche en fer",
+      "price": 105
+    },
+    {
+      "desc": "Outil de prospection : extrait des minerais plus rares.",
+      "icon": "res://assets/generated/shop_items/outils_pioche_or.png",
+      "name": "Pioche en or",
+      "price": 280
+    },
+    {
+      "desc": "Outil de prospection : extrait des minerais plus rares.",
+      "icon": "res://assets/generated/shop_items/outils_pioche_adamantine.png",
+      "name": "Pioche en adamantine",
+      "price": 630
+    },
+    {
+      "desc": "Outil de prospection : extrait des minerais plus rares.",
+      "icon": "res://assets/generated/shop_items/outils_pioche_diamant.png",
+      "name": "Pioche en diamant",
+      "price": 1120
+    },
+    {
+      "desc": "Outil de prospection : extrait des minerais plus rares.",
+      "icon": "res://assets/generated/shop_items/outils_pioche_etherium.png",
+      "name": "Pioche en étherium",
+      "price": 1960
+    },
+    {
+      "desc": "Outil de prospection : extrait des minerais plus rares.",
+      "icon": "res://assets/generated/shop_items/outils_pioche_galactite.png",
+      "name": "Pioche en galactite",
+      "price": 2940
+    },
+    {
+      "desc": "Outil de prospection : extrait des minerais plus rares.",
+      "icon": "res://assets/generated/shop_items/outils_pioche_sinaris.png",
+      "name": "Pioche en sinaris",
+      "price": 4200
+    },
+    {
+      "desc": "Outil de prospection : extrait des minerais plus rares.",
+      "icon": "res://assets/generated/shop_items/outils_pioche_nerarium.png",
+      "name": "Pioche en nérarium",
+      "price": 5950
+    },
+    {
+      "desc": "Outil de prospection : extrait des minerais plus rares.",
+      "icon": "res://assets/generated/shop_items/outils_pioche_astral.png",
+      "name": "Pioche en astrale",
+      "price": 8400
+    },
+    {
+      "desc": "Outil de prospection : extrait des minerais plus rares.",
+      "icon": "res://assets/generated/shop_items/outils_pioche_celestial.png",
+      "name": "Pioche en céleste",
+      "price": 14000
+    },
+    {
+      "desc": "Outil de prospection : extrait des minerais plus rares.",
+      "icon": "res://assets/generated/shop_items/outils_pioche_infernal.png",
+      "name": "Pioche en infernale",
+      "price": 21000
+    }
+  ],
+  "plastrons": [
+    {
+      "desc": "Augmente la défense de 5.",
+      "icon": "res://assets/generated/shop_items/plastrons_armure_bois_plastron.png",
+      "name": "Plastron en bois",
+      "price": 30
+    },
+    {
+      "desc": "Augmente la défense de 8.",
+      "icon": "res://assets/generated/shop_items/plastrons_armure_cuir_plastron.png",
+      "name": "Plastron en cuir",
+      "price": 55
+    },
+    {
+      "desc": "Augmente la défense de 16.",
+      "icon": "res://assets/generated/shop_items/plastrons_armure_cuivre_plastron.png",
+      "name": "Plastron en cuivre",
+      "price": 120
+    },
+    {
+      "desc": "Augmente la défense de 31.",
+      "icon": "res://assets/generated/shop_items/plastrons_armure_fer_plastron.png",
+      "name": "Plastron en fer",
+      "price": 240
+    },
+    {
+      "desc": "Augmente la défense de 81.",
+      "icon": "res://assets/generated/shop_items/plastrons_armure_or_plastron.png",
+      "name": "Plastron en or",
+      "price": 640
+    },
+    {
+      "desc": "Augmente la défense de 181.",
+      "icon": "res://assets/generated/shop_items/plastrons_armure_adamantine_plastron.png",
+      "name": "Plastron en adamantine",
+      "price": 1440
+    },
+    {
+      "desc": "Augmente la défense de 321.",
+      "icon": "res://assets/generated/shop_items/plastrons_armure_diamant_plastron.png",
+      "name": "Plastron en diamant",
+      "price": 2560
+    },
+    {
+      "desc": "Augmente la défense de 561.",
+      "icon": "res://assets/generated/shop_items/plastrons_armure_etherium_plastron.png",
+      "name": "Plastron en etherium",
+      "price": 4480
+    },
+    {
+      "desc": "Augmente la défense de 841.",
+      "icon": "res://assets/generated/shop_items/plastrons_armure_galactite_plastron.png",
+      "name": "Plastron en galactite",
+      "price": 6720
+    },
+    {
+      "desc": "Augmente la défense de 1201.",
+      "icon": "res://assets/generated/shop_items/plastrons_armure_sinaris_plastron.png",
+      "name": "Plastron en sinaris",
+      "price": 9600
+    },
+    {
+      "desc": "Augmente la défense de 1701.",
+      "icon": "res://assets/generated/shop_items/plastrons_armure_nerarium_plastron.png",
+      "name": "Plastron en nerarium",
+      "price": 13600
+    },
+    {
+      "desc": "Augmente la défense de 2401.",
+      "icon": "res://assets/generated/shop_items/plastrons_armure_astral_plastron.png",
+      "name": "Plastron astral",
+      "price": 19200
+    },
+    {
+      "desc": "Augmente la défense de 4001.",
+      "icon": "res://assets/generated/shop_items/plastrons_armure_celestial_plastron.png",
+      "name": "Plastron des cieux",
+      "price": 32000
+    },
+    {
+      "desc": "Augmente la défense de 6001.",
+      "icon": "res://assets/generated/shop_items/plastrons_armure_infernal_plastron.png",
+      "name": "Plastron des enfers",
+      "price": 48000
+    }
+  ],
+  "utilitaires": [
+    {
+      "desc": "Augmente la chance de critique de 1 %.",
+      "icon": "res://assets/generated/shop_items/utilitaires_anneau_cuivre.png",
+      "name": "Anneau en cuivre",
+      "price": 40
+    },
+    {
+      "desc": "Augmente la chance de critique de 2 %.",
+      "icon": "res://assets/generated/shop_items/utilitaires_anneau_fer.png",
+      "name": "Anneau en fer",
+      "price": 105
+    },
+    {
+      "desc": "Augmente la chance de critique de 3 %.",
+      "icon": "res://assets/generated/shop_items/utilitaires_anneau_or.png",
+      "name": "Anneau en or",
+      "price": 280
+    },
+    {
+      "desc": "Augmente la chance de critique de 4 %.",
+      "icon": "res://assets/generated/shop_items/utilitaires_anneau_adamantine.png",
+      "name": "Anneau en adamantine",
+      "price": 630
+    },
+    {
+      "desc": "Augmente la chance de critique de 5 %.",
+      "icon": "res://assets/generated/shop_items/utilitaires_anneau_diamant.png",
+      "name": "Anneau en diamant",
+      "price": 1120
+    },
+    {
+      "desc": "Augmente la chance de critique de 6 %.",
+      "icon": "res://assets/generated/shop_items/utilitaires_anneau_etherium.png",
+      "name": "Anneau en étherium",
+      "price": 1960
+    },
+    {
+      "desc": "Augmente la chance de critique de 7 %.",
+      "icon": "res://assets/generated/shop_items/utilitaires_anneau_galactite.png",
+      "name": "Anneau en galactite",
+      "price": 2940
+    },
+    {
+      "desc": "Augmente la chance de critique de 8 %.",
+      "icon": "res://assets/generated/shop_items/utilitaires_anneau_sinaris.png",
+      "name": "Anneau en sinaris",
+      "price": 4200
+    },
+    {
+      "desc": "Augmente la chance de critique de 9 %.",
+      "icon": "res://assets/generated/shop_items/utilitaires_anneau_nerarium.png",
+      "name": "Anneau en nérarium",
+      "price": 5950
+    },
+    {
+      "desc": "Augmente la chance de critique de 10 %.",
+      "icon": "res://assets/generated/shop_items/utilitaires_anneau_astral.png",
+      "name": "Anneau en astral",
+      "price": 8400
+    },
+    {
+      "desc": "Augmente la chance de critique de 11 %.",
+      "icon": "res://assets/generated/shop_items/utilitaires_anneau_celestial.png",
+      "name": "Anneau en céleste",
+      "price": 14000
+    },
+    {
+      "desc": "Augmente la chance de critique de 12 %.",
+      "icon": "res://assets/generated/shop_items/utilitaires_anneau_infernal.png",
+      "name": "Anneau en infernal",
+      "price": 21000
+    }
+  ]
+}

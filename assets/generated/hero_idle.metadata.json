@@ -1,0 +1,46 @@
+{
+	"animation_name": "idle_standing_still_and_breathing_subtly",
+	"animation_style": "",
+	"animation_type": "idle, standing still and breathing subtly",
+	"columns": 4,
+	"directions": [],
+	"frame_count": 4,
+	"frame_height": 286,
+	"frame_paths": [],
+	"frame_regions": [
+		{
+			"h": 286,
+			"w": 244,
+			"x": 0,
+			"y": 0
+		},
+		{
+			"h": 286,
+			"w": 244,
+			"x": 244,
+			"y": 0
+		},
+		{
+			"h": 286,
+			"w": 244,
+			"x": 488,
+			"y": 0
+		},
+		{
+			"h": 286,
+			"w": 244,
+			"x": 732,
+			"y": 0
+		}
+	],
+	"frame_width": 244,
+	"name": "hero_idle",
+	"prompt": "idle, standing still and breathing subtly",
+	"rows": 1,
+	"source_image": "res://assets/generated/hero_base.png",
+	"source_tool": "animate_sprite",
+	"spritesheet_height": 286,
+	"spritesheet_path": "res://assets/generated/hero_idle.png",
+	"spritesheet_width": 976,
+	"type": "animation"
+}

@@ -1,0 +1,264 @@
+﻿id;nom;rig;triangles;couleurs;image;statut
+player_hero;Le Joueur (héros);humanoid;1988;défaut;;ok
+mon_p01_1_le_zombie_ambulant;Le Zombie Ambulant;humanoid;1976;image;zombie ambulant.png;ok
+mon_p01_2_la_brute_zombie;La Brute Zombie;humanoid;1988;image;brute zombie.png;ok
+mon_p01_3_le_zombie_pestilentiel;Le Zombie Pestilentiel;humanoid;1976;image;zombie pestilentiel.png;ok
+mon_p01_4_zombie_veteran;Zombie Vétéran;humanoid;1976;image;zombie vétéran.png;ok
+mon_p01_5_le_porteur_de_plaie;Le Porteur de Plaie;humanoid;1976;image;porteur de plaie.png;ok
+mon_p01_6_la_gargouille_putride;La Gargouille Putride;winged;1616;image;gargouille putride.png;ok
+mon_p01_7_le_necro_troll;Le Nécro-Troll;humanoid;1976;image;nécro-troll.png;ok
+mon_p01_8_le_moissonneur_de_chair;Le Moissonneur de Chair;humanoid;2032;défaut;;ok
+mon_p02_1_le_squelette_guerrier;Le Squelette Guerrier;humanoid;1988;image;squelette guerrier.png;ok
+mon_p02_2_l_archer_squelette;L'Archer Squelette;humanoid;1976;défaut;;ok
+mon_p02_3_le_chevalier_squelette;Le Chevalier Squelette;humanoid;1988;image;chevalier squelette.png;ok
+mon_p02_4_mage_squelette;Mage Squelette;humanoid;2418;image;mage squelette.png;ok
+mon_p02_5_le_squelette_piquier;Le Squelette Piquier;humanoid;1976;image;squelette piquier.png;ok
+mon_p02_6_l_arbaletrier_d_elite;L'Arbalétrier d'Élite;humanoid;1976;image;l'arbalétrier d'élite.png;ok
+mon_p02_7_le_pretre_des_os;Le Prêtre des Os;humanoid;2418;image;prêtre des os.png;ok
+mon_p02_8_l_abomination_d_os;L'Abomination d'Os;humanoid;1976;image;l'abomination d'os.png;ok
+mon_p03_1_gobelin;Gobelin;humanoid;1988;image;gobelin.png;ok
+mon_p03_2_orc;Orc;humanoid;1988;image;orc.png;ok
+mon_p03_3_hobgobelin;Hobgobelin;humanoid;1988;image;hobgobelin.png;ok
+mon_p03_4_gobelours;Gobelours;humanoid;1988;image;gobelours.png;ok
+mon_p03_5_le_gobelin_kamikaze;Le Gobelin Kamikaze;humanoid;1988;image;gobelin kamikaze.png;ok
+mon_p03_6_l_orc_frenetique;L'Orc Frénétique;humanoid;1988;image;l'orc frénétique.png;ok
+mon_p03_7_le_chamane_hobgobelin;Le Chamane Hobgobelin;humanoid;2418;image;gobelin.png;ok
+mon_p03_8_le_geant_gobloide;Le Géant Gobloïde;humanoid;1976;défaut;;ok
+mon_p04_1_le_larvaire_stral;Le Larvaire Stral;insect;2944;image;larvaire stral.png;ok
+mon_p04_2_le_scarabee_de_void;Le Scarabée de Void;insect;2944;image;scarabée de void.png;ok
+mon_p04_3_la_mante_stellaire;La Mante Stellaire;insect;2944;image;mante stellaire.png;ok
+mon_p04_4_la_reine_arachnide;La Reine Arachnide;insect;2944;image;reine arachnide.png;ok
+mon_p04_5_l_eclaireur_void_crawler;L'Éclaireur Void-Crawler;insect;2944;image;éclaireur void-crawler.png;ok
+mon_p04_6_le_scarabee_bombardier_void;Le Scarabée Bombardier Void;insect;2944;image;scarabée bombardier void.png;ok
+mon_p04_7_la_tisseuse_void_web;La tisseuse Void-Web;insect;2944;image;tisseuse void-web.png;ok
+mon_p04_8_l_abomination_d_insectoides;L'Abomination d'Insectoïdes;insect;2944;défaut;;ok
+mon_p05_1_le_imp_ardent;Le Imp Ardent;humanoid;2304;image;imp ardent.png;ok
+mon_p05_2_le_demon_de_choc;Le Démon de Choc;humanoid;2304;image;démon de choc.png;ok
+mon_p05_3_la_succube_ombragee;La Succube Ombragée;humanoid;2448;image;succube ombragée.png;ok
+mon_p05_4_le_seigneurs_des_flammes;Le Seigneurs des Flammes;humanoid;1976;défaut;;ok
+mon_p05_5_la_gargouille_d_abime;La Gargouille d'Abîme;winged;1616;image;gargouille de l'abîme.png;ok
+mon_p05_6_le_demon_de_la_glace_d_enfer;Le Démon de la Glace d'Enfer;humanoid;2304;image;démon de la glace d'enfer.png;ok
+mon_p05_7_l_adorateur_d_abime;L'Adorateur d'Abîme;humanoid;2418;image;l'adorateur d'abîme.png;ok
+mon_p05_8_l_avatar_du_neant;L'Avatar du Néant;floating;2192;image;l'avatar du néant.png;ok
+mon_p06_1_l_elementaire_de_givre;L'Élémentaire de Givre;floating;2192;image;élémentaire de givre.png;ok
+mon_p06_2_l_elementaire_de_foudre;L'Élémentaire de Foudre;floating;2192;image;élémentaire de foudre.png;ok
+mon_p06_3_l_elementaire_de_magma;L'Élémentaire de Magma;floating;2192;image;élémentaire de magma.png;ok
+mon_p06_4_le_golem_astral;Le Golem Astral;construct;1988;image;golem astral.png;ok
+mon_p06_5_l_elementaire_d_ombre_lumiere;L'Élémentaire d'Ombre-Lumière;floating;2192;image;élémentaire d'ombre-lumière.png;ok
+mon_p06_6_l_elementaire_de_temps;L'Élémentaire de Temps;floating;2192;image;élémentaire du temps.png;ok
+mon_p06_7_le_golem_d_energie_solaire;Le Golem d'Énergie Solaire;construct;1988;image;golem solaire.png;ok
+mon_p06_8_l_elementaire_de_vide_pur;L'Élémentaire de Vide Pur;floating;2192;image;élémentaire de vide pur.png;ok
+mon_p07_1_le_dronien_de_reconnaissance;Le Dronien de Reconnaissance;construct;1988;défaut;;ok
+mon_p07_2_le_golem_de_fer;Le Golem de Fer;construct;1988;image;golem de fer.png;ok
+mon_p07_3_l_executeur_mecanique;L'Exécuteur Mécanique;construct;2000;image;l'éxécuteur mécanique.png;ok
+mon_p07_4_le_titano_noyau;Le Titano-Noyau;construct;1988;image;titano-noyau.png;ok
+mon_p07_5_le_scarabee_mecanique;Le Scarabée Mécanique;insect;2944;image;scarabée mécanique.png;ok
+mon_p07_6_l_automate_araignee;L'Automate Araignée;insect;2944;image;l'automate araignée.png;ok
+mon_p07_7_le_golem_de_vapeur;Le Golem de Vapeur;construct;1988;image;golem de vapeur.png;ok
+mon_p07_8_l_automate_de_soins;L'Automate de Soins;construct;1988;image;automate de soin.png;ok
+mon_p08_1_le_sporeur_volant;Le Sporeur Volant;winged;1616;image;sporeur volant.png;ok
+mon_p08_2_le_myconide_protecteur;Le Myconide Protecteur;humanoid;1976;image;myconide protecteur.png;ok
+mon_p08_3_le_toxi_champignon;Le Toxi-Champignon;humanoid;1976;image;toxi-champignon.png;ok
+mon_p08_4_l_abomination_sylvestre;L'Abomination Sylvestre;humanoid;1976;image;l'abomination sylvestre.png;ok
+mon_p08_5_le_myconide_eclaireur;Le Myconide Éclaireur;humanoid;1976;image;myconide éclaireur.png;ok
+mon_p08_6_le_myconide_sorcier;Le Myconide Sorcier;humanoid;2418;image;myconide sorcier.png;ok
+mon_p08_7_le_toxi_moissonneur;Le Toxi-Moissonneur;humanoid;2032;image;toxi-moissonneur.png;ok
+mon_p08_8_la_nuee_de_spores_toxiques;La Nuée de Spores Toxiques;insect;2944;image;nuée de spores.png;ok
+mon_p09_1_l_ombre_rampante;L'Ombre Rampante;floating;2192;image;l'ombre rampante.png;ok
+mon_p09_2_le_spectre_des_ruines;Le Spectre des Ruines;floating;2192;image;spectre des ruines.png;ok
+mon_p09_3_la_banshee_hurlante;La Banshee Hurlante;winged;1616;image;banshee hurlante.png;ok
+mon_p09_4_le_faucheur_d_ames;Le Faucheur d'Âmes;humanoid;2032;image;faucheur d'ame.png;ok
+mon_p09_5_le_spectre_d_harceleur;Le Spectre d'Harceleur;floating;2192;image;spectre harceleur.png;ok
+mon_p09_6_l_ombre_vorace;L'Ombre Vorace;floating;2192;image;l'ombre vorace.png;ok
+mon_p09_7_le_spectre_mage;Le Spectre Mage;floating;2192;image;spectre mage.png;ok
+mon_p09_8_la_banshee_sanguinaire;La Banshee Sanguinaire;winged;1616;image;banshee sanguinaire.png;ok
+mon_p10_1_le_lezard_de_chasse;Le Lézard de Chasse;quadruped;3144;image;lézard de chasse.png;ok
+mon_p10_2_le_guerrier_drakan;Le Guerrier Drakan;humanoid;2228;image;guerrier drakan.png;ok
+mon_p10_3_le_chamane_ecailleux;Le Chamane Écailleux;humanoid;2658;défaut;;ok
+mon_p10_4_le_tyrannosaure_d_acier;Le Tyrannosaure d'Acier;quadruped;3144;image;tyrannosaure d'acier.png;ok
+mon_p10_5_le_sauroide_rodeur;Le Sauroïde Rôdeur;quadruped;3144;image;sauroïde rodeur.png;ok
+mon_p10_6_le_guerrier_ecailleux_de_sang;Le Guerrier Écailleux de Sang;humanoid;2228;image;guerrier écailleux de sang.png;ok
+mon_p10_7_le_chamane_de_guerre;Le Chamane de Guerre;humanoid;2418;défaut;;ok
+mon_p10_8_le_crocodilien_monstrueux;Le Crocodilien Monstrueux;quadruped;3144;image;crocodilien monstrueux.png;ok
+mon_p11_1_le_serviteur_sanglant;Le Serviteur Sanglant;humanoid;1976;image;serviteur sanglant.png;ok
+mon_p11_2_le_chasseur_nocturne;Le Chasseur Nocturne;humanoid;1976;image;chasseur nocturne.png;ok
+mon_p11_3_la_noblesse_vampire;La Noblesse Vampire;humanoid;1976;image;noblesse vampire.png;ok
+mon_p11_4_le_seigneur_d_ebene;Le Seigneur d'Ébène;humanoid;1976;image;seigneur d'ébène.png;ok
+mon_p11_5_le_thall_sanglant;Le Thall Sanglant;humanoid;1976;image;thall sanglant.png;ok
+mon_p11_6_le_chevalier_vampire;Le Chevalier Vampire;humanoid;1988;image;chevalier vampire.png;ok
+mon_p11_7_la_comtesse_vampire;La Comtesse Vampire;humanoid;1976;image;comtesse vampire.png;ok
+mon_p11_8_l_abomination_vampire;L'Abomination Vampire;humanoid;1976;image;abomination vampire.png;ok
+mon_p12_1_le_cherubin_celeste;Le Chérubin Céleste;winged;2120;image;chérubin céleste.png;ok
+mon_p12_2_le_gardien_d_ether;Le Gardien d'Éther;humanoid;1988;image;gardien d'ether.png;ok
+mon_p12_3_l_archange_redempteur;L'Archange Rédempteur;winged;2120;image;l'archange rédempteur.png;ok
+mon_p12_4_l_entite_solaire;L'Entité Solaire;floating;2192;image;l'entité solaire.png;ok
+mon_p12_5_le_cherubin_de_sagesse;Le Chérubin de Sagesse;winged;2120;image;chérubin de sagesse.png;ok
+mon_p12_6_le_gardien_d_ether_elite;Le Gardien d'Éther Élite;humanoid;1988;image;gardien d'ether.png;ok
+mon_p12_7_l_archange_de_justice;L'Archange de Justice;winged;2120;image;l'archange de justice.png;ok
+mon_p12_8_l_avatar_du_neant_divin;L'Avatar du Néant Divin;floating;2192;image;l'avatar du néant.png;ok
+mon_p13_1_le_triton_des_profondeurs;Le Triton des Profondeurs;humanoid;1976;image;triton des profondeurs.png;ok
+mon_p13_2_le_crabe_des_marees;Le Crabe des Marées;insect;2944;défaut;;ok
+mon_p13_3_le_leviathan_stellaire;Le Leviathan Stellaire;serpent;11520;image;leviathan stellaire.png;ok
+mon_p13_4_le_devoreur_cosmique;Le Dévoreur Cosmique;humanoid;1976;image;dévoreur cosmique.png;ok
+mon_p13_5_le_triton_eclaireur;Le Triton Éclaireur;humanoid;1976;image;triton éclaireur.png;ok
+mon_p13_6_le_crabe_des_abysses;Le Crabe des Abysses;insect;2944;image;crabe des abysses électrique.png;ok
+mon_p13_7_le_leviathan_des_etoiles;Le Leviathan des Étoiles;serpent;11520;défaut;;ok
+mon_p13_8_l_abomination_crabroide;L'Abomination Crabroïde;insect;2944;défaut;;ok
+mon_p14_1_l_anomalie_temporelle;L'Anomalie Temporelle;floating;2192;image;l'anomalie temporelle.png;ok
+mon_p14_2_le_shifter_de_realite;Le Shifter de Réalité;floating;2192;image;shifter de réalité.png;ok
+mon_p14_3_le_gardien_de_la_breche;Le Gardien de la Brèche;humanoid;1988;image;gardien de la brèche.png;ok
+mon_p14_4_l_omega_du_neant;L'Oméga du Néant;floating;2192;image;l'oméga du néant.png;ok
+mon_p14_5_le_shifter_de_temps;Le Shifter de Temps;floating;2192;image;shifter du temps.png;ok
+mon_p14_6_l_anomalie_de_gravite;L'Anomalie de Gravité;floating;2192;image;l'anomalie de gravité.png;ok
+mon_p14_7_le_gardien_de_la_breche_elite;Le Gardien de la Brèche Élite;humanoid;1988;image;gardien de la brèche.png;ok
+mon_p14_8_l_abomination_du_neant;L'Abomination du Néant;humanoid;1976;image;abomination du néant.png;ok
+chr_c_garde_recrue;Marc le Conscrit (Garde Recrue);humanoid;1988;défaut;;ok
+chr_c_archere_novice;Elia des Bois (Archère Novice);humanoid;1976;défaut;;ok
+chr_c_apprenti_mage;Leo Étincelle (Apprenti Mage);humanoid;2418;défaut;;ok
+chr_c_voleur_chemin;Jax le Rapide (Voleur de Grand Chemin);humanoid;1988;défaut;;ok
+chr_c_soigneuse_village;Anna la Devote (Soigneuse du Village);humanoid;1976;défaut;;ok
+chr_c_paysan_colere;Barnabé (Paysan en Colère);humanoid;1976;défaut;;ok
+chr_c_inicie_acolyte;Brother Thomas (Initié Acolyte);humanoid;2418;défaut;;ok
+chr_c_milicien_ville;Pierre le Vigilant (Milicien de la Ville);humanoid;1976;défaut;;ok
+chr_uc_sergent_garde;Capitaine Boris (Sergent de la Garde);humanoid;1988;défaut;;ok
+chr_uc_chasseuse_ombres;Kaelen (Chasseuse de Ombres);humanoid;1976;défaut;;ok
+chr_uc_pyromancien;Ignis (Pyromancien Ambulant);humanoid;1976;défaut;;ok
+chr_uc_mercenaire;Erik le Hacheur (Mercenaire Assoiffé);humanoid;1988;défaut;;ok
+chr_uc_pretresse_rosee;Lyra (Prêtresse de la Rosée);humanoid;2418;défaut;;ok
+chr_uc_escrimeur_dunes;Samir (Escrimeur des Dunes);humanoid;1988;défaut;;ok
+chr_uc_alchimiste;Fizzle (Alchimiste Instable);humanoid;2418;défaut;;ok
+chr_r_chevalier_aurore;Sir Garreth (Chevalier de l'Aurore);humanoid;1988;défaut;;ok
+chr_r_sorciere_glaces;Freya (Sorcière des Glaces);humanoid;2418;défaut;;ok
+chr_r_barde_envoutant;Dorian (Barde Envoûtant);humanoid;1976;défaut;;ok
+chr_r_assassin_voile;Shadow (Assassin du Voile);humanoid;1988;défaut;;ok
+chr_r_druide_canopee;Oren (Druide de la Canopée);humanoid;2418;défaut;;ok
+chr_r_geomancien;Terran (Geomancien des Roaches);humanoid;1976;défaut;;ok
+chr_sr_maitre_lames;Kenshin le Vagabond (Maître des Lames);humanoid;1988;défaut;;ok
+chr_sr_haute_pretresse;Selene (Haute Prêtresse d'Elune);humanoid;2418;défaut;;ok
+chr_sr_necromancien;Malakor (Nécromancien d'Ébène);humanoid;2418;défaut;;ok
+chr_sr_valkyrie_tempetes;Brynhildr (Valkyrie des Tempêtes);humanoid;2132;défaut;;ok
+chr_sr_inquisiteur_flamme;Valerius (Inquisiteur de la Flamme);humanoid;2076;défaut;;ok
+chr_sr_artificier_goblin;Boom-Master Zog (Artificier Goblinoïde);humanoid;1976;défaut;;ok
+chr_ssr_dragonnier;Ignar & Drako (Dragonnier Céleste);winged;1616;défaut;;ok
+chr_ssr_paladin_soleil;Lord Solarius (Paladin du Soleil d'Or);humanoid;1988;défaut;;ok
+chr_ssr_archimage_conseil;Arcane Master Vaelen (Archimage du Conseil);humanoid;2418;défaut;;ok
+chr_ssr_reine_vampires;Carmilla Bloodrose (Reine des Vampires);humanoid;1976;défaut;;ok
+chr_ssr_ronin_eclipse;Kurogane (Ronin des Éclipses);humanoid;1988;défaut;;ok
+chr_ssr_plus_archange;Gabriel le Messager (Archange Gabriel);humanoid;2120;défaut;;ok
+chr_ssr_plus_seigneur_demon;Azazel le Maudit (Seigneur Démon Azazel);humanoid;2304;défaut;;ok
+chr_ssr_plus_titan_profondeurs;Leviathan (Titain des Profondeurs);serpent;11520;image;leviathan stellaire.png;ok
+chr_ssr_plus_lame_vide;Voidrunner Kassa (Lame du Vide);humanoid;1976;défaut;;ok
+chr_l_deesse_temps;Chronos (Déesse du Temps);humanoid;1976;défaut;;ok
+chr_l_empereur_celeste;Huang Long (Empereur Céleste);humanoid;1976;défaut;;ok
+chr_l_phenix_primordial;Ignis Eternal (Phénix Primordial);winged;1616;défaut;;ok
+chr_l_gardienne_etoiles;Astraea (Gardienne des Étoiles);humanoid;1988;défaut;;ok
+chr_sl_roi_abysses;Behemoth le Dévoreur (Roi des Abysses);construct;2076;défaut;;ok
+chr_sl_princesse_tourments;Lilith la Corruptrice (Princesse des Tourments);humanoid;2304;défaut;;ok
+chr_sl_faucheuse_ames;Thanatos (Faucheuse d'Âmes);humanoid;2032;défaut;;ok
+chr_ssl_seigneur_trous_noirs;Singularity (Signeur des Trous Noirs);floating;2192;défaut;;ok
+chr_ssl_dechireur_espace;Warp Master Zerox (Déchireur d'Espace);humanoid;1976;défaut;;ok
+chr_ssl_distordeur;Graviton (Distordeur Temporel);humanoid;1976;défaut;;ok
+chr_ssl_plus_tisseur_galaxie;Orion le Cosmographe (Tisseur de Galaxie);humanoid;1976;défaut;;ok
+chr_ssl_plus_nebuleuse;Andromeda (Nébuleuse Vivante);floating;2192;défaut;;ok
+chr_ur_architecte_univers;Deus Ex Aethelgard (Architecte de l'Univers);floating;2192;défaut;;ok
+chr_ex_entite_source;THE SYSTEM : ORIGINAL CORE (Entité Source Transcendante);floating;2192;défaut;;ok
+fam_001_poussin_etincelant;Poussin étincelant;quadruped;3144;défaut;;ok
+fam_002_spore_lumineuse;Spore lumineuse;floating;2192;défaut;;ok
+fam_003_bulbe_magique;Bulbe magique;floating;2192;défaut;;ok
+fam_004_feu_follet_bleu;Feu follet bleu;floating;2192;défaut;;ok
+fam_005_graine_d_ether;Graine d'Éther;floating;2192;défaut;;ok
+fam_006_bebe_ent;Bébé Ent;floating;2192;défaut;;ok
+fam_007_liane_vivante;Liane vivante;floating;2192;défaut;;ok
+fam_008_lotus_flottant;Lotus flottant;floating;2192;défaut;;ok
+fam_009_esprit_de_la_rosee;Esprit de la Rosée;floating;2192;défaut;;ok
+fam_010_flamme_folle;Flamme folle;floating;2192;défaut;;ok
+fam_011_tortue_de_mousse;Tortue de mousse;quadruped;3144;défaut;;ok
+fam_012_golem_de_terreau;Golem de terreau;construct;1988;défaut;;ok
+fam_013_cristal_mouvant;Cristal mouvant;floating;2192;défaut;;ok
+fam_014_mini_tornade;Mini Tornade;floating;2192;défaut;;ok
+fam_015_salamandre_de_lave;Salamandre de lave;quadruped;3144;défaut;;ok
+fam_016_esprit_des_glaces;Esprit des glaces;floating;2192;défaut;;ok
+fam_017_cactus_amical;Cactus amical;floating;2192;défaut;;ok
+fam_018_fleur_carnivore_miniature;Fleur carnivore miniature;floating;2192;défaut;;ok
+fam_019_bebe_treant;Bébé Treant;floating;2192;défaut;;ok
+fam_020_gardien_du_bosquet;Gardien du Bosquet;floating;2192;défaut;;ok
+fam_021_louveteau_d_ombre;Louveteau d'ombre;quadruped;3144;défaut;;ok
+fam_022_renard_a_deux_queues;Renard à deux queues;quadruped;3144;défaut;;ok
+fam_023_chouette_celeste;Chouette céleste;winged;1616;défaut;;ok
+fam_024_ourson_de_givre;Ourson de givre;quadruped;3144;défaut;;ok
+fam_025_panthere_de_brume;Panthère de brume;quadruped;3144;défaut;;ok
+fam_026_faucon_d_or;Faucon d'or;winged;1616;défaut;;ok
+fam_027_blaireau_de_roche;Blaireau de roche;quadruped;3144;défaut;;ok
+fam_028_ecureuil_volant_magique;Ecureuil volant magique;winged;1616;défaut;;ok
+fam_029_cerf_d_argent;Cerf d'argent;quadruped;3144;défaut;;ok
+fam_030_corbeau_prophetique;Corbeau prophétique;winged;1616;défaut;;ok
+fam_031_serpent_d_amethyste;Serpent d'améthyste;serpent;11520;défaut;;ok
+fam_032_lynx_des_neiges;Lynx des neiges;quadruped;3144;défaut;;ok
+fam_033_sanglier_de_pierre;Sanglier de pierre;quadruped;3144;défaut;;ok
+fam_034_chauve_souris_d_ebene;Chauve-souris d'ébène;winged;1616;défaut;;ok
+fam_035_cameleon_d_ether;Caméléon d'éther;quadruped;3144;défaut;;ok
+fam_036_bison_de_magma;Bison de magma;quadruped;3144;défaut;;ok
+fam_037_guepard_d_eclair;Guépard d'éclair;quadruped;3144;défaut;;ok
+fam_038_loutre_des_marees;Loutre des marées;quadruped;3144;défaut;;ok
+fam_039_herisson_d_epines_magiques;Hérisson d'épines magiques;quadruped;3144;défaut;;ok
+fam_040_aigle_des_tempetes;Aigle des tempêtes;winged;1616;défaut;;ok
+fam_041_bebe_dragon_de_feu;Bébé Dragon de Feu;winged;1616;image;Dragon.png;ok
+fam_042_dragonnet_d_ether;Dragonnet d'Éther;winged;1616;image;Dragon.png;ok
+fam_043_dragon_des_glaces;Dragon des Glaces;winged;1616;image;Dragon.png;ok
+fam_044_mini_griffon;Mini Griffon;winged;1616;image;Griffon.png;ok
+fam_045_hippogriffe_dore;Hippogriffe doré;winged;1616;image;Hippogriffe.png;ok
+fam_046_pegase_d_argent;Pégase d'argent;winged;1616;image;pégase.png;ok
+fam_047_chimeau_celeste;Chimeau céleste;quadruped;3144;défaut;;ok
+fam_048_hydre_miniature;Hydre miniature;serpent;11520;défaut;;ok
+fam_049_bebe_basilic;Bébé Basilic;serpent;11520;défaut;;ok
+fam_050_manticore_junior;Manticore junior;winged;1616;défaut;;ok
+fam_051_phenix_de_cendre;Phénix de cendre;winged;1616;image;Phénix.png;ok
+fam_052_wyverne_d_acide;Wyverne d'acide;winged;1616;défaut;;ok
+fam_053_bebe_gargouille;Bébé Gargouille;winged;1616;défaut;;ok
+fam_054_minotaure_miniature;Minotaure miniature;quadruped;3144;image;minotaure miniature.png;ok
+fam_055_kitsune_sacre;Kitsune sacré;quadruped;3144;image;Kitsune.png;ok
+fam_056_sphinx_erudit;Sphinx érudit;quadruped;3144;défaut;;ok
+fam_057_bebe_leviathan;Bébé Léviathan;serpent;11520;défaut;;ok
+fam_058_licorne_etoilee;Licorne étoilée;quadruped;3144;image;Licorne.png;ok
+fam_059_chirac_de_jade;Chirac de jade;quadruped;3144;défaut;;ok
+fam_060_nidhogg_miniature;Nidhögg miniature;serpent;11520;défaut;;ok
+fam_061_squelette_dansant;Squelette dansant;quadruped;3144;défaut;;ok
+fam_062_petit_imp_corrompu;Petit Imp corrompu;quadruped;3144;défaut;;ok
+fam_063_ombre_rampante;Ombre rampante;floating;2192;image;l'ombre rampante.png;ok
+fam_064_crane_volant_flamboyant;Crâne volant flamboyant;floating;2192;défaut;;ok
+fam_065_bebe_demon_des_gouffres;Bébé Démon des gouffres;quadruped;3144;défaut;;ok
+fam_066_spectre_melancolique;Spectre mélancolique;floating;2192;défaut;;ok
+fam_067_citrouille_hantee;Citrouille hantée;floating;2192;défaut;;ok
+fam_068_chat_noir_d_outre_tombe;Chat noir d'outre-tombe;quadruped;3144;défaut;;ok
+fam_069_succube_miniature;Succube miniature;quadruped;3144;défaut;;ok
+fam_070_gargouille_d_obsidienne;Gargouille d'obsidienne;winged;1616;image;gargouille_obsidienne.png;ok
+fam_071_esprit_de_ranc_ur;Esprit de rancœur;floating;2192;défaut;;ok
+fam_072_liche_miniature;Liche miniature;quadruped;3144;défaut;;ok
+fam_073_main_desincarnee;Main désincarnée;floating;2192;défaut;;ok
+fam_074_vampire_miniature;Vampire miniature;quadruped;3144;défaut;;ok
+fam_075_bebe_cerbere;Bébé Cerbère;quadruped;3144;défaut;;ok
+fam_076_poupee_vaudou_animee;Poupée vaudou animée;quadruped;3144;défaut;;ok
+fam_077_faucheuse_miniature;Faucheuse miniature;floating;2192;défaut;;ok
+fam_078_ombre_de_terreur;Ombre de terreur;floating;2192;défaut;;ok
+fam_079_serpent_d_ossements;Serpent d'ossements;serpent;11520;défaut;;ok
+fam_080_roi_squelette_miniature;Roi Squelette miniature;quadruped;3144;défaut;;ok
+fam_081_mini_automate;Mini Automate;construct;1988;image;mini automate.png;ok
+fam_082_golem_de_rouages;Golem de rouages;construct;1988;image;golem de rouages.png;ok
+fam_083_centaure_miniature;Centaure miniature;quadruped;3144;image;centaure miniature.png;ok
+fam_084_epee_flottante_eveillee_demoniaque;Epée flottante éveillée démoniaque;construct;2316;image;épée flottante éveillée démoniaque.png;ok
+fam_085_minotaure_miniature;Minotaure miniature;construct;2076;image;minotaure miniature.png;ok
+fam_086_lezard_titan_miniature;Lézard titan miniature;quadruped;3144;image;Lézard titan miniature.png;ok
+fam_087_singe_colossale;Singe colossale;quadruped;3144;défaut;;ok
+fam_088_nuage_d_orage_miniature;Nuage d'orage miniature;floating;2192;image;Nuage d'orage miniature.png;ok
+fam_089_chimere_miniature;Chimère miniature;quadruped;3144;image;chimère miniature.png;ok
+fam_090_pegase_miniature;Pégase miniature;winged;1616;image;pégase.png;ok
+fam_091_golem_de_pieces_d_or;Golem de pièces d'or;construct;1988;image;golem de pièces d'or.png;ok
+fam_092_sphinx_miniature;Sphinx miniature;quadruped;3144;image;sphinx miniature.png;ok
+fam_093_meduse_gorgone;Méduse (gorgone);construct;1988;défaut;;ok
+fam_094_kraken_miniature;Kraken miniature;serpent;11520;image;kraken miniature.png;ok
+fam_095_meteorite_vivante;Météorite vivante;floating;2192;image;météorite vivante.png;ok
+fam_096_loup_celeste_miniature;Loup céleste miniature;quadruped;3144;image;loup céleste miniature.png;ok
+fam_097_serpent_monde_miniature;Serpent-monde miniature;serpent;11520;image;serpent-monde cosmique.png;ok
+fam_098_aigle_mecanique;Aigle mécanique;winged;1616;image;aigle mécanique.png;ok
+fam_099_fragment_d_etoile_cosmique;Fragment d'étoile cosmique;floating;2192;image;fragement d'étoile cosmique.png;ok
+fam_100_l_il_du_neant;L'Œil du Néant;floating;2192;image;abomination du néant.png;ok

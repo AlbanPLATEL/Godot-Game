@@ -1,0 +1,1576 @@
+{
+  "planetes": [
+    {
+      "id": 1,
+      "monstres": [
+        {
+          "nom": "Le Zombie Ambulant",
+          "sprite": "/Mob/zombie ambulant.png",
+          "competence": "Griffure",
+          "couleur": "#22c55e",
+          "traits": [],
+          "pv": 79,
+          "attaque": 21,
+          "defense": 10,
+          "vitesse": 86
+        },
+        {
+          "nom": "La Brute Zombie",
+          "sprite": "/Mob/brute zombie.png",
+          "competence": "Charge bestiale",
+          "couleur": "#2fc867",
+          "traits": [
+            "CHARGE"
+          ],
+          "pv": 124,
+          "attaque": 26,
+          "defense": 15,
+          "vitesse": 77
+        },
+        {
+          "nom": "Le Zombie Pestilentiel",
+          "sprite": "/Mob/zombie pestilentiel.png",
+          "competence": "Jet de bile",
+          "couleur": "#3ccb71",
+          "traits": [
+            "POISON"
+          ],
+          "pv": 94,
+          "attaque": 24,
+          "defense": 13,
+          "vitesse": 86
+        },
+        {
+          "nom": "Zombie Vétéran",
+          "sprite": "/Mob/zombie vétéran.png",
+          "competence": "Écrasement pestilentiel",
+          "couleur": "#49cf7a",
+          "traits": [
+            "BOUCLIER",
+            "CHARGE"
+          ],
+          "pv": 137,
+          "attaque": 30,
+          "defense": 18,
+          "vitesse": 86
+        },
+        {
+          "nom": "Le Porteur de Plaie",
+          "sprite": "/Mob/porteur de plaie.png",
+          "competence": "Miasme curatif",
+          "couleur": "#57d284",
+          "traits": [
+            "SOUTIEN"
+          ],
+          "pv": 97,
+          "attaque": 18,
+          "defense": 13,
+          "vitesse": 84
+        },
+        {
+          "nom": "La Gargouille Putride",
+          "sprite": "/Mob/gargouille putride.png",
+          "competence": "Piqué putride",
+          "couleur": "#64d68e",
+          "traits": [
+            "VOLANT",
+            "ENTAILLE"
+          ],
+          "pv": 90,
+          "attaque": 22,
+          "defense": 12,
+          "vitesse": 103
+        },
+        {
+          "nom": "Le Nécro-Troll",
+          "sprite": "/Mob/nécro-troll.png",
+          "competence": "Poing nécrosé",
+          "couleur": "#71d997",
+          "traits": [
+            "REGEN"
+          ],
+          "pv": 136,
+          "attaque": 20,
+          "defense": 19,
+          "vitesse": 70
+        },
+        {
+          "nom": "Le Moissonneur de Chair",
+          "sprite": "/Mob/moissoneur de chair.png",
+          "competence": "Fauchage macabre",
+          "couleur": "#7edda1",
+          "traits": [
+            "ZONE"
+          ],
+          "pv": 131,
+          "attaque": 27,
+          "defense": 17,
+          "vitesse": 88
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "monstres": [
+        {
+          "nom": "Le Squelette Guerrier",
+          "sprite": "/Mob/squelette guerrier.png",
+          "competence": "Entaille d'os",
+          "couleur": "#cbd5e1",
+          "traits": [],
+          "pv": 104,
+          "attaque": 22,
+          "defense": 15,
+          "vitesse": 82
+        },
+        {
+          "nom": "L'Archer Squelette",
+          "sprite": "/Mob/squelette 1.png",
+          "competence": "Tir d'os",
+          "couleur": "#ced7e2",
+          "traits": [
+            "ENTAILLE"
+          ],
+          "pv": 76,
+          "attaque": 22,
+          "defense": 10,
+          "vitesse": 88
+        },
+        {
+          "nom": "Le Chevalier Squelette",
+          "sprite": "/Mob/chevalier squelette.png",
+          "competence": "Garde d'ossements",
+          "couleur": "#d1dae4",
+          "traits": [
+            "BOUCLIER"
+          ],
+          "pv": 139,
+          "attaque": 20,
+          "defense": 19,
+          "vitesse": 73
+        },
+        {
+          "nom": "Mage Squelette",
+          "sprite": "/Mob/mage squelette.png",
+          "competence": "Jugement des os",
+          "couleur": "#d4dce6",
+          "traits": [
+            "SORCIER",
+            "SILENCE"
+          ],
+          "pv": 144,
+          "attaque": 29,
+          "defense": 19,
+          "vitesse": 86
+        },
+        {
+          "nom": "Le Squelette Piquier",
+          "sprite": "/Mob/squelette piquier.png",
+          "competence": "Formation de piques",
+          "couleur": "#d7dfe8",
+          "traits": [
+            "EPINES"
+          ],
+          "pv": 94,
+          "attaque": 24,
+          "defense": 13,
+          "vitesse": 84
+        },
+        {
+          "nom": "L'Arbalétrier d'Élite",
+          "sprite": "/Mob/l'arbalétrier d'élite.png",
+          "competence": "Carreau transperçant",
+          "couleur": "#dae1ea",
+          "traits": [
+            "PERCANT"
+          ],
+          "pv": 127,
+          "attaque": 28,
+          "defense": 16,
+          "vitesse": 90
+        },
+        {
+          "nom": "Le Prêtre des Os",
+          "sprite": "/Mob/prêtre des os.png",
+          "competence": "Appel des ossements",
+          "couleur": "#dde4eb",
+          "traits": [
+            "INVOQUE",
+            "BOUCLIER"
+          ],
+          "pv": 97,
+          "attaque": 18,
+          "defense": 13,
+          "vitesse": 82
+        },
+        {
+          "nom": "L'Abomination d'Os",
+          "sprite": "/Mob/l'abomination d'os.png",
+          "competence": "Écrasement d'ossements",
+          "couleur": "#e0e6ed",
+          "traits": [
+            "ZONE"
+          ],
+          "pv": 191,
+          "attaque": 29,
+          "defense": 21,
+          "vitesse": 67
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "monstres": [
+        {
+          "nom": "Gobelin",
+          "sprite": "/Mob/gobelin.png",
+          "competence": "Coup de dague",
+          "couleur": "#65a30d",
+          "traits": [
+            "ENTAILLE"
+          ],
+          "pv": 77,
+          "attaque": 22,
+          "defense": 10,
+          "vitesse": 86
+        },
+        {
+          "nom": "Orc",
+          "sprite": "/Mob/orc.png",
+          "competence": "Hache brutale",
+          "couleur": "#6ea81b",
+          "traits": [
+            "CHARGE"
+          ],
+          "pv": 120,
+          "attaque": 26,
+          "defense": 15,
+          "vitesse": 77
+        },
+        {
+          "nom": "Hobgobelin",
+          "sprite": "/Mob/hobgobelin.png",
+          "competence": "Charge de guerre",
+          "couleur": "#77ae2a",
+          "traits": [
+            "BOUCLIER"
+          ],
+          "pv": 104,
+          "attaque": 22,
+          "defense": 15,
+          "vitesse": 86
+        },
+        {
+          "nom": "Gobelours",
+          "sprite": "/Mob/gobelours.png",
+          "competence": "Rugissement du clan",
+          "couleur": "#80b338",
+          "traits": [
+            "CHARGE",
+            "REGEN"
+          ],
+          "pv": 133,
+          "attaque": 31,
+          "defense": 17,
+          "vitesse": 86
+        },
+        {
+          "nom": "Le Gobelin Kamikaze",
+          "sprite": "/Mob/gobelin kamikaze.png",
+          "competence": "Charge explosive",
+          "couleur": "#89b947",
+          "traits": [
+            "KAMIKAZE"
+          ],
+          "pv": 84,
+          "attaque": 23,
+          "defense": 11,
+          "vitesse": 101
+        },
+        {
+          "nom": "L'Orc Frénétique",
+          "sprite": "/Mob/l'orc frénétique.png",
+          "competence": "Frénésie sanglante",
+          "couleur": "#93be55",
+          "traits": [
+            "BERSERK"
+          ],
+          "pv": 124,
+          "attaque": 26,
+          "defense": 15,
+          "vitesse": 79
+        },
+        {
+          "nom": "Le Chamane Hobgobelin",
+          "sprite": "/Mob/chaman hobgobelin.png",
+          "competence": "Totem de la horde",
+          "couleur": "#9cc464",
+          "traits": [
+            "SOUTIEN"
+          ],
+          "pv": 89,
+          "attaque": 20,
+          "defense": 12,
+          "vitesse": 82
+        },
+        {
+          "nom": "Le Géant Gobloïde",
+          "sprite": "/Mob/orc.png",
+          "competence": "Piétinement colossal",
+          "couleur": "#a5c972",
+          "traits": [
+            "ZONE"
+          ],
+          "pv": 176,
+          "attaque": 32,
+          "defense": 19,
+          "vitesse": 67
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "monstres": [
+        {
+          "nom": "Le Larvaire Stral",
+          "sprite": "/Mob/larvaire stral.png",
+          "competence": "Morsure acide",
+          "couleur": "#a855f7",
+          "traits": [
+            "POISON"
+          ],
+          "pv": 81,
+          "attaque": 20,
+          "defense": 11,
+          "vitesse": 86
+        },
+        {
+          "nom": "Le Scarabée de Void",
+          "sprite": "/Mob/scarabée de void.png",
+          "competence": "Carapace du vide",
+          "couleur": "#ad5ff7",
+          "traits": [
+            "BOUCLIER"
+          ],
+          "pv": 147,
+          "attaque": 19,
+          "defense": 21,
+          "vitesse": 71
+        },
+        {
+          "nom": "La Mante Stellaire",
+          "sprite": "/Mob/mante stellaire.png",
+          "competence": "Lames stellaires",
+          "couleur": "#b269f7",
+          "traits": [
+            "FURTIF",
+            "ENTAILLE"
+          ],
+          "pv": 82,
+          "attaque": 24,
+          "defense": 11,
+          "vitesse": 103
+        },
+        {
+          "nom": "La Reine Arachnide",
+          "sprite": "/Mob/reine arachnide.png",
+          "competence": "Ponte de la couvée",
+          "couleur": "#b773f8",
+          "traits": [
+            "INVOQUE",
+            "POISON"
+          ],
+          "pv": 140,
+          "attaque": 30,
+          "defense": 18,
+          "vitesse": 86
+        },
+        {
+          "nom": "L'Éclaireur Void-Crawler",
+          "sprite": "/Mob/éclaireur void-crawler.png",
+          "competence": "Piqûre vampirique",
+          "couleur": "#bc7df8",
+          "traits": [
+            "DRAIN_MANA",
+            "VOLANT"
+          ],
+          "pv": 88,
+          "attaque": 22,
+          "defense": 12,
+          "vitesse": 101
+        },
+        {
+          "nom": "Le Scarabée Bombardier Void",
+          "sprite": "/Mob/scarabée bombardier void.png",
+          "competence": "Salve explosive",
+          "couleur": "#c288f9",
+          "traits": [
+            "ZONE"
+          ],
+          "pv": 81,
+          "attaque": 29,
+          "defense": 11,
+          "vitesse": 86
+        },
+        {
+          "nom": "La Tisseuse Void-Web",
+          "sprite": "/Mob/tisseuse void-web.png",
+          "competence": "Toile du vide",
+          "couleur": "#c792f9",
+          "traits": [
+            "RALENTI",
+            "CONTROLE"
+          ],
+          "pv": 129,
+          "attaque": 28,
+          "defense": 17,
+          "vitesse": 86
+        },
+        {
+          "nom": "L'Abomination d'Insectoïdes",
+          "sprite": "/Mob/l'abomination insectoïde.png",
+          "competence": "Déferlante d'insectes",
+          "couleur": "#cc9cfa",
+          "traits": [
+            "ZONE",
+            "REGEN"
+          ],
+          "pv": 185,
+          "attaque": 30,
+          "defense": 20,
+          "vitesse": 67
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "monstres": [
+        {
+          "nom": "Le Imp Ardent",
+          "sprite": "/Mob/imp ardent.png",
+          "competence": "Boule de braise",
+          "couleur": "#ef4444",
+          "traits": [
+            "BRULURE"
+          ],
+          "pv": 85,
+          "attaque": 19,
+          "defense": 11,
+          "vitesse": 86
+        },
+        {
+          "nom": "Le Démon de Choc",
+          "sprite": "/Mob/démon de choc.png",
+          "competence": "Onde de choc",
+          "couleur": "#ef4f4f",
+          "traits": [
+            "CONTROLE"
+          ],
+          "pv": 97,
+          "attaque": 24,
+          "defense": 14,
+          "vitesse": 84
+        },
+        {
+          "nom": "La Succube Ombragée",
+          "sprite": "/Mob/succube ombragée.png",
+          "competence": "Baiser d'ombre",
+          "couleur": "#f05a5a",
+          "traits": [
+            "DRAIN_MANA",
+            "SILENCE"
+          ],
+          "pv": 86,
+          "attaque": 27,
+          "defense": 11,
+          "vitesse": 86
+        },
+        {
+          "nom": "Le Seigneur des Flammes",
+          "sprite": "/Mob/seigneur des flammes.png",
+          "competence": "Fournaise infernale",
+          "couleur": "#f16565",
+          "traits": [
+            "ZONE",
+            "BRULURE"
+          ],
+          "pv": 147,
+          "attaque": 28,
+          "defense": 19,
+          "vitesse": 86
+        },
+        {
+          "nom": "La Gargouille d'Abîme",
+          "sprite": "/Mob/gargouille de l'abîme.png",
+          "competence": "Souffle feu-glace",
+          "couleur": "#f27070",
+          "traits": [
+            "VOLANT",
+            "SORCIER"
+          ],
+          "pv": 82,
+          "attaque": 24,
+          "defense": 11,
+          "vitesse": 101
+        },
+        {
+          "nom": "Le Démon de la Glace d'Enfer",
+          "sprite": "/Mob/démon de la glace d'enfer.png",
+          "competence": "Gel infernal",
+          "couleur": "#f37c7c",
+          "traits": [
+            "RALENTI"
+          ],
+          "pv": 140,
+          "attaque": 20,
+          "defense": 20,
+          "vitesse": 73
+        },
+        {
+          "nom": "L'Adorateur d'Abîme",
+          "sprite": "/Mob/l'adorateur d'abîme.png",
+          "competence": "Rituel d'invocation",
+          "couleur": "#f48787",
+          "traits": [
+            "INVOQUE"
+          ],
+          "pv": 99,
+          "attaque": 18,
+          "defense": 13,
+          "vitesse": 82
+        },
+        {
+          "nom": "L'Avatar du Néant",
+          "sprite": "/Mob/l'avatar du néant.png",
+          "competence": "Chaos pur",
+          "couleur": "#f59292",
+          "traits": [
+            "ABSORBE",
+            "ZONE"
+          ],
+          "pv": 124,
+          "attaque": 29,
+          "defense": 16,
+          "vitesse": 88
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "monstres": [
+        {
+          "nom": "L'Élémentaire de Givre",
+          "sprite": "/Mob/élémentaire de givre.png",
+          "competence": "Éclat de givre",
+          "couleur": "#38bdf8",
+          "traits": [
+            "RALENTI"
+          ],
+          "pv": 98,
+          "attaque": 23,
+          "defense": 14,
+          "vitesse": 82
+        },
+        {
+          "nom": "L'Élémentaire de Foudre",
+          "sprite": "/Mob/élémentaire de foudre.png",
+          "competence": "Arc de foudre",
+          "couleur": "#43c0f8",
+          "traits": [
+            "CONTROLE"
+          ],
+          "pv": 87,
+          "attaque": 23,
+          "defense": 11,
+          "vitesse": 101
+        },
+        {
+          "nom": "L'Élémentaire de Magma",
+          "sprite": "/Mob/élémentaire de magma.png",
+          "competence": "Coulée de magma",
+          "couleur": "#4fc4f8",
+          "traits": [
+            "BRULURE"
+          ],
+          "pv": 127,
+          "attaque": 25,
+          "defense": 16,
+          "vitesse": 79
+        },
+        {
+          "nom": "Le Golem Astral",
+          "sprite": "/Mob/golem astral.png",
+          "competence": "Poing astral",
+          "couleur": "#5bc8f9",
+          "traits": [
+            "BOUCLIER",
+            "CHARGE"
+          ],
+          "pv": 136,
+          "attaque": 31,
+          "defense": 18,
+          "vitesse": 86
+        },
+        {
+          "nom": "L'Élémentaire d'Ombre-Lumière",
+          "sprite": "/Mob/élémentaire d'ombre-lumière.png",
+          "competence": "Éclipse confuse",
+          "couleur": "#67ccf9",
+          "traits": [
+            "SILENCE",
+            "VOLANT"
+          ],
+          "pv": 86,
+          "attaque": 27,
+          "defense": 11,
+          "vitesse": 84
+        },
+        {
+          "nom": "L'Élémentaire de Temps",
+          "sprite": "/Mob/élémentaire du temps.png",
+          "competence": "Faille temporelle",
+          "couleur": "#73d0fa",
+          "traits": [
+            "TEMPS"
+          ],
+          "pv": 89,
+          "attaque": 26,
+          "defense": 12,
+          "vitesse": 86
+        },
+        {
+          "nom": "Le Golem d'Énergie Solaire",
+          "sprite": "/Mob/golem solaire.png",
+          "competence": "Éruption solaire",
+          "couleur": "#7fd4fa",
+          "traits": [
+            "SOUTIEN",
+            "ZONE"
+          ],
+          "pv": 91,
+          "attaque": 19,
+          "defense": 12,
+          "vitesse": 82
+        },
+        {
+          "nom": "L'Élémentaire de Vide Pur",
+          "sprite": "/Mob/élémentaire de vide pur.png",
+          "competence": "Néant absorbant",
+          "couleur": "#8bd8fa",
+          "traits": [
+            "ABSORBE",
+            "DRAIN_MANA"
+          ],
+          "pv": 130,
+          "attaque": 28,
+          "defense": 17,
+          "vitesse": 88
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "monstres": [
+        {
+          "nom": "Le Dronien de Reconnaissance",
+          "sprite": "/Mob/golemite.png",
+          "competence": "Tir laser",
+          "couleur": "#94a3b8",
+          "traits": [
+            "PERCANT"
+          ],
+          "pv": 82,
+          "attaque": 20,
+          "defense": 11,
+          "vitesse": 86
+        },
+        {
+          "nom": "Le Golem de Fer",
+          "sprite": "/Mob/golem de fer.png",
+          "competence": "Poing d'acier",
+          "couleur": "#9aa8bc",
+          "traits": [
+            "BOUCLIER"
+          ],
+          "pv": 132,
+          "attaque": 21,
+          "defense": 18,
+          "vitesse": 71
+        },
+        {
+          "nom": "L'Exécuteur Mécanique",
+          "sprite": "/Mob/l'éxécuteur mécanique.png",
+          "competence": "Exécution",
+          "couleur": "#a0aec0",
+          "traits": [
+            "CHARGE"
+          ],
+          "pv": 118,
+          "attaque": 27,
+          "defense": 14,
+          "vitesse": 79
+        },
+        {
+          "nom": "Le Titano-Noyau",
+          "sprite": "/Mob/titano-noyau.png",
+          "competence": "Surcharge du noyau",
+          "couleur": "#a7b3c4",
+          "traits": [
+            "BOUCLIER",
+            "ZONE"
+          ],
+          "pv": 143,
+          "attaque": 29,
+          "defense": 19,
+          "vitesse": 86
+        },
+        {
+          "nom": "Le Scarabée Mécanique",
+          "sprite": "/Mob/scarabée mécanique.png",
+          "competence": "Nuée d'automates",
+          "couleur": "#adb9c9",
+          "traits": [
+            "ZONE"
+          ],
+          "pv": 90,
+          "attaque": 22,
+          "defense": 12,
+          "vitesse": 101
+        },
+        {
+          "nom": "L'Automate Araignée",
+          "sprite": "/Mob/l'automate araignée.png",
+          "competence": "Lames d'araignée",
+          "couleur": "#b4becd",
+          "traits": [
+            "FURTIF"
+          ],
+          "pv": 82,
+          "attaque": 24,
+          "defense": 11,
+          "vitesse": 103
+        },
+        {
+          "nom": "Le Golem de Vapeur",
+          "sprite": "/Mob/golem de vapeur.png",
+          "competence": "Explosion de vapeur",
+          "couleur": "#bac4d1",
+          "traits": [
+            "ZONE",
+            "BRULURE"
+          ],
+          "pv": 141,
+          "attaque": 19,
+          "defense": 20,
+          "vitesse": 70
+        },
+        {
+          "nom": "L'Automate de Soins",
+          "sprite": "/Mob/automate de soin.png",
+          "competence": "Réparation d'urgence",
+          "couleur": "#c0c9d5",
+          "traits": [
+            "SOUTIEN"
+          ],
+          "pv": 100,
+          "attaque": 17,
+          "defense": 13,
+          "vitesse": 84
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "monstres": [
+        {
+          "nom": "Le Sporeur Volant",
+          "sprite": "/Mob/sporeur volant.png",
+          "competence": "Nuage de spores",
+          "couleur": "#84cc16",
+          "traits": [
+            "VOLANT",
+            "POISON"
+          ],
+          "pv": 76,
+          "attaque": 22,
+          "defense": 10,
+          "vitesse": 86
+        },
+        {
+          "nom": "Le Myconide Protecteur",
+          "sprite": "/Mob/myconide protecteur.png",
+          "competence": "Chapeau protecteur",
+          "couleur": "#8bcf23",
+          "traits": [
+            "BOUCLIER"
+          ],
+          "pv": 139,
+          "attaque": 20,
+          "defense": 19,
+          "vitesse": 71
+        },
+        {
+          "nom": "Le Toxi-Champignon",
+          "sprite": "/Mob/toxi-champignon.png",
+          "competence": "Spores toxiques",
+          "couleur": "#92d231",
+          "traits": [
+            "POISON"
+          ],
+          "pv": 103,
+          "attaque": 22,
+          "defense": 14,
+          "vitesse": 86
+        },
+        {
+          "nom": "L'Abomination Sylvestre",
+          "sprite": "/Mob/l'abomination sylvestre.png",
+          "competence": "Racines ancestrales",
+          "couleur": "#9ad53f",
+          "traits": [
+            "REGEN",
+            "CHARGE"
+          ],
+          "pv": 132,
+          "attaque": 32,
+          "defense": 17,
+          "vitesse": 86
+        },
+        {
+          "nom": "Le Myconide Éclaireur",
+          "sprite": "/Mob/myconide éclaireur.png",
+          "competence": "Dard empoisonné",
+          "couleur": "#a1d84d",
+          "traits": [
+            "POISON"
+          ],
+          "pv": 83,
+          "attaque": 23,
+          "defense": 11,
+          "vitesse": 101
+        },
+        {
+          "nom": "Le Myconide Sorcier",
+          "sprite": "/Mob/myconide sorcier.png",
+          "competence": "Sort fongique",
+          "couleur": "#a8db5b",
+          "traits": [
+            "SORCIER"
+          ],
+          "pv": 87,
+          "attaque": 27,
+          "defense": 11,
+          "vitesse": 86
+        },
+        {
+          "nom": "Le Toxi-Moissonneur",
+          "sprite": "/Mob/toxi-moissonneur.png",
+          "competence": "Faux de champignon",
+          "couleur": "#b0de69",
+          "traits": [
+            "ENTAILLE",
+            "ZONE"
+          ],
+          "pv": 138,
+          "attaque": 26,
+          "defense": 18,
+          "vitesse": 86
+        },
+        {
+          "nom": "La Nuée de Spores Toxiques",
+          "sprite": "/Mob/nuée de spores.png",
+          "competence": "Nuée mortelle",
+          "couleur": "#b7e177",
+          "traits": [
+            "ZONE",
+            "POISON"
+          ],
+          "pv": 82,
+          "attaque": 24,
+          "defense": 11,
+          "vitesse": 101
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "monstres": [
+        {
+          "nom": "L'Ombre Rampante",
+          "sprite": "/Mob/l'ombre rampante.png",
+          "competence": "Étreinte d'ombre",
+          "couleur": "#8b5cf6",
+          "traits": [
+            "FURTIF"
+          ],
+          "pv": 80,
+          "attaque": 21,
+          "defense": 10,
+          "vitesse": 86
+        },
+        {
+          "nom": "Le Spectre des Ruines",
+          "sprite": "/Mob/spectre des ruines.png",
+          "competence": "Toucher spectral",
+          "couleur": "#9165f6",
+          "traits": [
+            "VOLANT"
+          ],
+          "pv": 104,
+          "attaque": 22,
+          "defense": 15,
+          "vitesse": 84
+        },
+        {
+          "nom": "La Banshee Hurlante",
+          "sprite": "/Mob/banshee hurlante.png",
+          "competence": "Hurlement strident",
+          "couleur": "#986ff7",
+          "traits": [
+            "SILENCE"
+          ],
+          "pv": 81,
+          "attaque": 29,
+          "defense": 11,
+          "vitesse": 86
+        },
+        {
+          "nom": "Le Faucheur d'Âmes",
+          "sprite": "/Mob/faucheur d'ame.png",
+          "competence": "Moisson d'âmes",
+          "couleur": "#9f79f7",
+          "traits": [
+            "VIE",
+            "ZONE"
+          ],
+          "pv": 139,
+          "attaque": 30,
+          "defense": 18,
+          "vitesse": 86
+        },
+        {
+          "nom": "Le Spectre d'Harceleur",
+          "sprite": "/Mob/spectre harceleur.png",
+          "competence": "Frappe dans le dos",
+          "couleur": "#a683f8",
+          "traits": [
+            "FURTIF",
+            "VOLANT"
+          ],
+          "pv": 88,
+          "attaque": 22,
+          "defense": 12,
+          "vitesse": 101
+        },
+        {
+          "nom": "L'Ombre Vorace",
+          "sprite": "/Mob/l'ombre vorace.png",
+          "competence": "Dévoration",
+          "couleur": "#ad8cf8",
+          "traits": [
+            "DRAIN_MANA",
+            "VIE"
+          ],
+          "pv": 94,
+          "attaque": 24,
+          "defense": 13,
+          "vitesse": 86
+        },
+        {
+          "nom": "Le Spectre Mage",
+          "sprite": "/Mob/spectre mage.png",
+          "competence": "Sort spectral",
+          "couleur": "#b496f9",
+          "traits": [
+            "SORCIER"
+          ],
+          "pv": 83,
+          "attaque": 28,
+          "defense": 11,
+          "vitesse": 82
+        },
+        {
+          "nom": "La Banshee Sanguinaire",
+          "sprite": "/Mob/banshee sanguinaire.png",
+          "competence": "Cri sanguinaire",
+          "couleur": "#bba0f9",
+          "traits": [
+            "SILENCE",
+            "VIE"
+          ],
+          "pv": 133,
+          "attaque": 27,
+          "defense": 17,
+          "vitesse": 88
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "monstres": [
+        {
+          "nom": "Le Lézard de Chasse",
+          "sprite": "/Mob/lézard de chasse.png",
+          "competence": "Morsure rapide",
+          "couleur": "#f59e0b",
+          "traits": [
+            "ENTAILLE"
+          ],
+          "pv": 89,
+          "attaque": 22,
+          "defense": 12,
+          "vitesse": 99
+        },
+        {
+          "nom": "Le Guerrier Drakan",
+          "sprite": "/Mob/guerrier drakan.png",
+          "competence": "Lance drakan",
+          "couleur": "#f5a319",
+          "traits": [
+            "CHARGE"
+          ],
+          "pv": 96,
+          "attaque": 24,
+          "defense": 13,
+          "vitesse": 84
+        },
+        {
+          "nom": "Le Chamane Écailleux",
+          "sprite": "/Mob/chaman écailleux.png",
+          "competence": "Rituel ancestral",
+          "couleur": "#f6a928",
+          "traits": [
+            "SOUTIEN"
+          ],
+          "pv": 95,
+          "attaque": 18,
+          "defense": 13,
+          "vitesse": 86
+        },
+        {
+          "nom": "Le Tyrannosaure d'Acier",
+          "sprite": "/Mob/tyrannosaure d'acier.png",
+          "competence": "Mâchoire d'acier",
+          "couleur": "#f6af36",
+          "traits": [
+            "CHARGE",
+            "BOUCLIER"
+          ],
+          "pv": 146,
+          "attaque": 29,
+          "defense": 19,
+          "vitesse": 86
+        },
+        {
+          "nom": "Le Sauroïde Rôdeur",
+          "sprite": "/Mob/sauroïde rodeur.png",
+          "competence": "Embuscade",
+          "couleur": "#f7b545",
+          "traits": [
+            "FURTIF"
+          ],
+          "pv": 81,
+          "attaque": 24,
+          "defense": 11,
+          "vitesse": 101
+        },
+        {
+          "nom": "Le Guerrier Écailleux de Sang",
+          "sprite": "/Mob/guerrier écailleux de sang.png",
+          "competence": "Rage reptilienne",
+          "couleur": "#f8bb54",
+          "traits": [
+            "BERSERK"
+          ],
+          "pv": 119,
+          "attaque": 27,
+          "defense": 15,
+          "vitesse": 79
+        },
+        {
+          "nom": "Le Chamane de Guerre",
+          "sprite": "/Mob/chaman de guerre.png",
+          "competence": "Malédiction guerrière",
+          "couleur": "#f8c062",
+          "traits": [
+            "SORCIER",
+            "BRULURE"
+          ],
+          "pv": 88,
+          "attaque": 27,
+          "defense": 12,
+          "vitesse": 82
+        },
+        {
+          "nom": "Le Crocodilien Monstrueux",
+          "sprite": "/Mob/crocodilien monstrueux.png",
+          "competence": "Roulis mortel",
+          "couleur": "#f9c671",
+          "traits": [
+            "CHARGE",
+            "REGEN"
+          ],
+          "pv": 169,
+          "attaque": 33,
+          "defense": 18,
+          "vitesse": 67
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "monstres": [
+        {
+          "nom": "Le Serviteur Sanglant",
+          "sprite": "/Mob/serviteur sanglant.png",
+          "competence": "Morsure servile",
+          "couleur": "#be123c",
+          "traits": [
+            "VIE"
+          ],
+          "pv": 78,
+          "attaque": 21,
+          "defense": 10,
+          "vitesse": 86
+        },
+        {
+          "nom": "Le Chasseur Nocturne",
+          "sprite": "/Mob/chasseur nocturne.png",
+          "competence": "Chasse nocturne",
+          "couleur": "#c12047",
+          "traits": [
+            "FURTIF"
+          ],
+          "pv": 86,
+          "attaque": 23,
+          "defense": 11,
+          "vitesse": 101
+        },
+        {
+          "nom": "La Noblesse Vampire",
+          "sprite": "/Mob/noblesse vampire.png",
+          "competence": "Saignée noble",
+          "couleur": "#c52e53",
+          "traits": [
+            "VIE",
+            "SORCIER"
+          ],
+          "pv": 105,
+          "attaque": 22,
+          "defense": 15,
+          "vitesse": 86
+        },
+        {
+          "nom": "Le Seigneur d'Ébène",
+          "sprite": "/Mob/seigneur d'ébène.png",
+          "competence": "Domination d'ébène",
+          "couleur": "#c93c5f",
+          "traits": [
+            "VIE",
+            "BOUCLIER"
+          ],
+          "pv": 134,
+          "attaque": 31,
+          "defense": 17,
+          "vitesse": 86
+        },
+        {
+          "nom": "Le Thall Sanglant",
+          "sprite": "/Mob/thall sanglant.png",
+          "competence": "Offrande de sang",
+          "couleur": "#cd4a6a",
+          "traits": [
+            "SACRIFICE"
+          ],
+          "pv": 95,
+          "attaque": 18,
+          "defense": 13,
+          "vitesse": 84
+        },
+        {
+          "nom": "Le Chevalier Vampire",
+          "sprite": "/Mob/chevalier vampire.png",
+          "competence": "Lame de sang",
+          "couleur": "#d15976",
+          "traits": [
+            "BOUCLIER",
+            "VIE"
+          ],
+          "pv": 146,
+          "attaque": 19,
+          "defense": 20,
+          "vitesse": 73
+        },
+        {
+          "nom": "La Comtesse Vampire",
+          "sprite": "/Mob/comtesse vampire.png",
+          "competence": "Regard envoûtant",
+          "couleur": "#d56782",
+          "traits": [
+            "CONTROLE"
+          ],
+          "pv": 81,
+          "attaque": 29,
+          "defense": 11,
+          "vitesse": 82
+        },
+        {
+          "nom": "L'Abomination Vampire",
+          "sprite": "/Mob/abomination vampire.png",
+          "competence": "Festin monstrueux",
+          "couleur": "#d9758d",
+          "traits": [
+            "REGEN",
+            "VIE"
+          ],
+          "pv": 178,
+          "attaque": 31,
+          "defense": 19,
+          "vitesse": 67
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "monstres": [
+        {
+          "nom": "Le Chérubin Céleste",
+          "sprite": "/Mob/chérubin céleste.png",
+          "competence": "Éclat céleste",
+          "couleur": "#fde047",
+          "traits": [
+            "SOUTIEN"
+          ],
+          "pv": 82,
+          "attaque": 20,
+          "defense": 11,
+          "vitesse": 86
+        },
+        {
+          "nom": "Le Gardien d'Éther",
+          "sprite": "/Mob/gardien d'ether.png",
+          "competence": "Égide d'éther",
+          "couleur": "#fde152",
+          "traits": [
+            "BOUCLIER"
+          ],
+          "pv": 148,
+          "attaque": 18,
+          "defense": 21,
+          "vitesse": 71
+        },
+        {
+          "nom": "L'Archange Rédempteur",
+          "sprite": "/Mob/l'archange rédempteur.png",
+          "competence": "Rédemption",
+          "couleur": "#fde35d",
+          "traits": [
+            "SOUTIEN",
+            "SORCIER"
+          ],
+          "pv": 136,
+          "attaque": 31,
+          "defense": 18,
+          "vitesse": 90
+        },
+        {
+          "nom": "L'Entité Solaire",
+          "sprite": "/Mob/entité solaire.png",
+          "competence": "Nova solaire",
+          "couleur": "#fde568",
+          "traits": [
+            "ZONE",
+            "BRULURE"
+          ],
+          "pv": 131,
+          "attaque": 27,
+          "defense": 17,
+          "vitesse": 86
+        },
+        {
+          "nom": "Le Chérubin de Sagesse",
+          "sprite": "/Mob/chérubin de sagesse.png",
+          "competence": "Chant de sagesse",
+          "couleur": "#fde773",
+          "traits": [
+            "SOUTIEN",
+            "SILENCE"
+          ],
+          "pv": 100,
+          "attaque": 17,
+          "defense": 13,
+          "vitesse": 84
+        },
+        {
+          "nom": "Le Gardien d'Éther Élite",
+          "sprite": "/Mob/gardien d'ether d'élite.png",
+          "competence": "Bastion d'éther",
+          "couleur": "#fde97e",
+          "traits": [
+            "BOUCLIER",
+            "CHARGE"
+          ],
+          "pv": 125,
+          "attaque": 29,
+          "defense": 16,
+          "vitesse": 90
+        },
+        {
+          "nom": "L'Archange de Justice",
+          "sprite": "/Mob/l'archange de justice.png",
+          "competence": "Lame de justice",
+          "couleur": "#fdeb89",
+          "traits": [
+            "CHARGE",
+            "PERCANT"
+          ],
+          "pv": 120,
+          "attaque": 26,
+          "defense": 15,
+          "vitesse": 76
+        },
+        {
+          "nom": "L'Avatar du Néant Divin",
+          "sprite": "/Mob/l'avatar du néant.png",
+          "competence": "Lumière divine",
+          "couleur": "#fded94",
+          "traits": [
+            "ZONE",
+            "ABSORBE"
+          ],
+          "pv": 187,
+          "attaque": 30,
+          "defense": 20,
+          "vitesse": 67
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "monstres": [
+        {
+          "nom": "Le Triton des Profondeurs",
+          "sprite": "/Mob/triton des profondeurs.png",
+          "competence": "Trident des profondeurs",
+          "couleur": "#06b6d4",
+          "traits": [
+            "ENTAILLE"
+          ],
+          "pv": 94,
+          "attaque": 24,
+          "defense": 13,
+          "vitesse": 82
+        },
+        {
+          "nom": "Le Crabe des Marées",
+          "sprite": "/Mob/crabe des abysses électrique.png",
+          "competence": "Pince des marées",
+          "couleur": "#14bad6",
+          "traits": [
+            "BOUCLIER"
+          ],
+          "pv": 137,
+          "attaque": 20,
+          "defense": 19,
+          "vitesse": 71
+        },
+        {
+          "nom": "Le Leviathan Stellaire",
+          "sprite": "/Mob/leviathan stellaire.png",
+          "competence": "Raz-de-marée stellaire",
+          "couleur": "#23bed9",
+          "traits": [
+            "ZONE",
+            "REGEN"
+          ],
+          "pv": 143,
+          "attaque": 29,
+          "defense": 19,
+          "vitesse": 90
+        },
+        {
+          "nom": "Le Dévoreur Cosmique",
+          "sprite": "/Mob/dévoreur cosmique.png",
+          "competence": "Gueule cosmique",
+          "couleur": "#32c3db",
+          "traits": [
+            "VIE",
+            "CHARGE"
+          ],
+          "pv": 138,
+          "attaque": 26,
+          "defense": 18,
+          "vitesse": 86
+        },
+        {
+          "nom": "Le Triton Éclaireur",
+          "sprite": "/Mob/triton éclaireur.png",
+          "competence": "Javelot éclair",
+          "couleur": "#41c7de",
+          "traits": [
+            "FURTIF"
+          ],
+          "pv": 82,
+          "attaque": 24,
+          "defense": 11,
+          "vitesse": 101
+        },
+        {
+          "nom": "Le Crabe des Abysses",
+          "sprite": "/Mob/crabe des abysses électrique.png",
+          "competence": "Pinces électriques",
+          "couleur": "#50cbe0",
+          "traits": [
+            "CONTROLE",
+            "EPINES"
+          ],
+          "pv": 141,
+          "attaque": 19,
+          "defense": 20,
+          "vitesse": 73
+        },
+        {
+          "nom": "Le Leviathan des Étoiles",
+          "sprite": "/Mob/léviathan stellaire.png",
+          "competence": "Vague d'étoiles",
+          "couleur": "#5fd0e3",
+          "traits": [
+            "ZONE"
+          ],
+          "pv": 189,
+          "attaque": 29,
+          "defense": 21,
+          "vitesse": 66
+        },
+        {
+          "nom": "L'Abomination Crabroïde",
+          "sprite": "/Mob/abomination craboïde.png",
+          "competence": "Fusion abyssale",
+          "couleur": "#6ed4e6",
+          "traits": [
+            "ZONE",
+            "BOUCLIER"
+          ],
+          "pv": 173,
+          "attaque": 32,
+          "defense": 19,
+          "vitesse": 67
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "monstres": [
+        {
+          "nom": "L'Anomalie Temporelle",
+          "sprite": "/Mob/l'anomalie temporelle.png",
+          "competence": "Boucle temporelle",
+          "couleur": "#e879f9",
+          "traits": [
+            "TEMPS"
+          ],
+          "pv": 99,
+          "attaque": 23,
+          "defense": 14,
+          "vitesse": 82
+        },
+        {
+          "nom": "Le Shifter de Réalité",
+          "sprite": "/Mob/shifter de réalité.png",
+          "competence": "Déphasage",
+          "couleur": "#e981f9",
+          "traits": [
+            "VOLANT",
+            "SILENCE"
+          ],
+          "pv": 88,
+          "attaque": 27,
+          "defense": 12,
+          "vitesse": 84
+        },
+        {
+          "nom": "Le Gardien de la Brèche",
+          "sprite": "/Mob/gardien de la brèche.png",
+          "competence": "Barrière de brèche",
+          "couleur": "#ea89f9",
+          "traits": [
+            "BOUCLIER"
+          ],
+          "pv": 132,
+          "attaque": 21,
+          "defense": 18,
+          "vitesse": 73
+        },
+        {
+          "nom": "L'Oméga du Néant",
+          "sprite": "/Mob/l'oméga du néant.png",
+          "competence": "Annihilation",
+          "couleur": "#ec91fa",
+          "traits": [
+            "ZONE",
+            "ABSORBE"
+          ],
+          "pv": 137,
+          "attaque": 30,
+          "defense": 18,
+          "vitesse": 86
+        },
+        {
+          "nom": "Le Shifter de Temps",
+          "sprite": "/Mob/shifter du temps.png",
+          "competence": "Distorsion spatio-temporelle",
+          "couleur": "#ed99fa",
+          "traits": [
+            "TEMPS",
+            "VOLANT"
+          ],
+          "pv": 87,
+          "attaque": 27,
+          "defense": 11,
+          "vitesse": 84
+        },
+        {
+          "nom": "L'Anomalie de Gravité",
+          "sprite": "/Mob/l'anomalie de gravité.png",
+          "competence": "Écrasement gravitationnel",
+          "couleur": "#eea1fa",
+          "traits": [
+            "GRAVITE"
+          ],
+          "pv": 138,
+          "attaque": 26,
+          "defense": 18,
+          "vitesse": 90
+        },
+        {
+          "nom": "Le Gardien de la Brèche Élite",
+          "sprite": "/Mob/gardien de la brèche d'élite.png",
+          "competence": "Rempart de brèche",
+          "couleur": "#f0a9fb",
+          "traits": [
+            "BOUCLIER",
+            "CHARGE"
+          ],
+          "pv": 126,
+          "attaque": 28,
+          "defense": 16,
+          "vitesse": 86
+        },
+        {
+          "nom": "L'Abomination du Néant",
+          "sprite": "/Mob/abomination du néant.png",
+          "competence": "Effondrement du néant",
+          "couleur": "#f1b1fb",
+          "traits": [
+            "ZONE",
+            "REGEN"
+          ],
+          "pv": 182,
+          "attaque": 31,
+          "defense": 20,
+          "vitesse": 67
+        }
+      ]
+    }
+  ]
+}

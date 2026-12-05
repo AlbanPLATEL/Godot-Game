@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cbspvn8y2hc3r"
+path="res://.godot/imported/error_002.ogg-eed9133d650490d6b7845cfc9ff8022d.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/resources/Sound/Interface Audio/error_002.ogg"
+dest_files=["res://.godot/imported/error_002.ogg-eed9133d650490d6b7845cfc9ff8022d.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cr7vmr7muhoe1"
+path="res://.godot/imported/maximize_004.ogg-776a1ab04bf5357fe9c003d4673bc4ef.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/resources/Sound/Interface Audio/maximize_004.ogg"
+dest_files=["res://.godot/imported/maximize_004.ogg-776a1ab04bf5357fe9c003d4673bc4ef.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

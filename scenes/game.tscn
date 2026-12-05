@@ -1,0 +1,1408 @@
+[gd_scene format=4 uid="uid://x7i4xqtkp2jt"]
+
+[ext_resource type="Texture2D" uid="uid://cfclpioa2r3t" path="res://assets/generated/village_map.png" id="1_bg"]
+[ext_resource type="Script" uid="uid://0yik4eo0msrw" path="res://scripts/player.gd" id="3_player"]
+[ext_resource type="Script" uid="uid://bvlh7o5sj1xtp" path="res://scripts/location.gd" id="4_location"]
+[ext_resource type="Texture2D" uid="uid://ywaa4tgr0dfd" path="res://assets/generated/hero_attack.png" id="4_u5sy4"]
+[ext_resource type="Script" uid="uid://c4g8cm7c4t6jg" path="res://scripts/game.gd" id="5_game"]
+[ext_resource type="Texture2D" uid="uid://cfiqf1hq53gf7" path="res://assets/generated/hero_idle.png" id="5_gee14"]
+[ext_resource type="Texture2D" uid="uid://dsystfdq3hufe" path="res://assets/generated/hero_walk.png" id="6_0tnpc"]
+[ext_resource type="Script" uid="uid://br5whhlorq1yy" path="res://scripts/shop.gd" id="8_ir15t"]
+[ext_resource type="Texture2D" uid="uid://d1sdj5lvbs8uk" path="res://assets/generated/npc_farmer.png" id="8_trtic"]
+[ext_resource type="Texture2D" uid="uid://c2u7nbv287xuc" path="res://assets/generated/npc_woman.png" id="9_ir15t"]
+[ext_resource type="Script" uid="uid://8cm3kyu4gd83" path="res://scripts/map_manager.gd" id="10_bt5mj"]
+[ext_resource type="Texture2D" uid="uid://bc46ab86e78lg" path="res://assets/generated/npc_shopkeeper.png" id="10_ca42v"]
+[ext_resource type="Texture2D" uid="uid://4cr7t715mkyd" path="res://assets/generated/npc_grandpa.png" id="11_rysoc"]
+[ext_resource type="Script" uid="uid://dtf3gkjv4ppwa" path="res://scripts/mission.gd" id="12_mission"]
+[ext_resource type="Texture2D" uid="uid://bw2gx4c6wciot" path="res://assets/generated/npc_alchemist.png" id="12_ssvqc"]
+[ext_resource type="Texture2D" uid="uid://bomff5c164p2s" path="res://assets/generated/npc_messenger.png" id="13_264po"]
+[ext_resource type="Script" uid="uid://dc05yyevoexe1" path="res://scripts/messagerie.gd" id="13_msg"]
+[ext_resource type="Texture2D" uid="uid://dbldl4ojmlh6a" path="res://assets/generated/npc_guard.png" id="14_1kice"]
+[ext_resource type="Script" uid="uid://bymnjdupcn02f" path="res://scripts/guilde.gd" id="14_guild"]
+[ext_resource type="Texture2D" uid="uid://dnauqod5wvb1s" path="res://assets/resources/Paysage/map 2.png" id="20_e1j6l"]
+[ext_resource type="Texture2D" uid="uid://dfmcwtd3sjud1" path="res://assets/resources/Paysage/map 3.png" id="22_bhx41"]
+[ext_resource type="Texture2D" uid="uid://c7sxs2loctsgo" path="res://assets/resources/Paysage/map 4.png" id="23_qnb83"]
+[ext_resource type="Script" path="res://scripts/hud.gd" id="24_hud"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vtaks"]
+atlas = ExtResource("4_u5sy4")
+region = Rect2(0, 0, 244, 286)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kvpfn"]
+atlas = ExtResource("4_u5sy4")
+region = Rect2(244, 0, 244, 286)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dinhu"]
+atlas = ExtResource("4_u5sy4")
+region = Rect2(488, 0, 244, 286)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kvuet"]
+atlas = ExtResource("4_u5sy4")
+region = Rect2(732, 0, 244, 286)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_trtic"]
+atlas = ExtResource("5_gee14")
+region = Rect2(0, 0, 244, 286)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ir15t"]
+atlas = ExtResource("5_gee14")
+region = Rect2(244, 0, 244, 286)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ca42v"]
+atlas = ExtResource("5_gee14")
+region = Rect2(488, 0, 244, 286)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rysoc"]
+atlas = ExtResource("5_gee14")
+region = Rect2(732, 0, 244, 286)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ssvqc"]
+atlas = ExtResource("6_0tnpc")
+region = Rect2(0, 0, 244, 286)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_264po"]
+atlas = ExtResource("6_0tnpc")
+region = Rect2(244, 0, 244, 286)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1kice"]
+atlas = ExtResource("6_0tnpc")
+region = Rect2(488, 0, 244, 286)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5newe"]
+atlas = ExtResource("6_0tnpc")
+region = Rect2(732, 0, 244, 286)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_37s47"]
+atlas = ExtResource("6_0tnpc")
+region = Rect2(976, 0, 244, 286)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bt5mj"]
+atlas = ExtResource("6_0tnpc")
+region = Rect2(1220, 0, 244, 286)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_e1j6l"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vtaks")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kvpfn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dinhu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kvuet")
+}],
+"loop": 0,
+"name": &"attack",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_trtic")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ir15t")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ca42v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rysoc")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ssvqc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_264po")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1kice")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5newe")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_37s47")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bt5mj")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 10.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_player"]
+radius = 18.0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_iywne"]
+texture = ExtResource("1_bg")
+texture_region_size = Vector2i(80, 80)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+8:0/0 = 0
+9:0/0 = 0
+10:0/0 = 0
+11:0/0 = 0
+12:0/0 = 0
+13:0/0 = 0
+14:0/0 = 0
+15:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+8:1/0 = 0
+9:1/0 = 0
+10:1/0 = 0
+11:1/0 = 0
+12:1/0 = 0
+13:1/0 = 0
+14:1/0 = 0
+15:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+8:2/0 = 0
+9:2/0 = 0
+10:2/0 = 0
+11:2/0 = 0
+12:2/0 = 0
+13:2/0 = 0
+14:2/0 = 0
+15:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+8:3/0 = 0
+9:3/0 = 0
+10:3/0 = 0
+11:3/0 = 0
+12:3/0 = 0
+13:3/0 = 0
+14:3/0 = 0
+15:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+8:4/0 = 0
+9:4/0 = 0
+10:4/0 = 0
+11:4/0 = 0
+12:4/0 = 0
+13:4/0 = 0
+14:4/0 = 0
+15:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+8:5/0 = 0
+9:5/0 = 0
+10:5/0 = 0
+11:5/0 = 0
+12:5/0 = 0
+13:5/0 = 0
+14:5/0 = 0
+15:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+8:6/0 = 0
+9:6/0 = 0
+10:6/0 = 0
+11:6/0 = 0
+12:6/0 = 0
+13:6/0 = 0
+14:6/0 = 0
+15:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+8:7/0 = 0
+9:7/0 = 0
+10:7/0 = 0
+11:7/0 = 0
+12:7/0 = 0
+13:7/0 = 0
+14:7/0 = 0
+15:7/0 = 0
+0:8/0 = 0
+1:8/0 = 0
+2:8/0 = 0
+3:8/0 = 0
+4:8/0 = 0
+5:8/0 = 0
+6:8/0 = 0
+7:8/0 = 0
+8:8/0 = 0
+9:8/0 = 0
+10:8/0 = 0
+11:8/0 = 0
+12:8/0 = 0
+13:8/0 = 0
+14:8/0 = 0
+15:8/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_p57ef"]
+tile_size = Vector2i(80, 80)
+sources/0 = SubResource("TileSetAtlasSource_iywne")
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_top"]
+size = Vector2(1280, 60)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bottom"]
+size = Vector2(1280, 56)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_left"]
+size = Vector2(52, 720)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_right"]
+size = Vector2(52, 720)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_u5sy4"]
+size = Vector2(240, 185)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gee14"]
+size = Vector2(150, 160)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0tnpc"]
+size = Vector2(225, 225)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vtaks"]
+size = Vector2(180, 130)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kvpfn"]
+size = Vector2(180, 200)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dinhu"]
+size = Vector2(107, 124)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kvuet"]
+size = Vector2(242, 215)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_marker"]
+size = Vector2(140, 44)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8ool0"]
+size = Vector2(80, 130)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_suyxu"]
+size = Vector2(1376, 40)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sgl2t"]
+size = Vector2(1376, 40)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qouja"]
+size = Vector2(40, 768)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wljb1"]
+size = Vector2(40, 768)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_v2yb1"]
+size = Vector2(300, 260)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_js0lu"]
+size = Vector2(200, 250)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gxtfn"]
+size = Vector2(240, 170)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_twgab"]
+size = Vector2(80, 130)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_02fa5"]
+size = Vector2(110, 160)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nepv3"]
+size = Vector2(130, 190)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7025r"]
+size = Vector2(300, 260)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_m4url"]
+size = Vector2(200, 250)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pr1ej"]
+size = Vector2(110, 160)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0sl42"]
+size = Vector2(1376, 40)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_oaba0"]
+size = Vector2(1376, 40)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_458eo"]
+size = Vector2(40, 768)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_h3rex"]
+size = Vector2(40, 768)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fedci"]
+size = Vector2(240, 190)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8qswn"]
+size = Vector2(90, 150)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rm0al"]
+size = Vector2(220, 250)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_i4re6"]
+size = Vector2(200, 190)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pf7vy"]
+size = Vector2(190, 160)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_o8ni1"]
+size = Vector2(130, 190)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3hbvx"]
+size = Vector2(240, 190)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_q8j3a"]
+size = Vector2(90, 150)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ms3bu"]
+size = Vector2(220, 250)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7ixpq"]
+size = Vector2(200, 190)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bk1p3"]
+size = Vector2(190, 160)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yd4ix"]
+size = Vector2(1376, 40)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_66xif"]
+size = Vector2(1376, 40)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bnuda"]
+size = Vector2(40, 768)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0rmfi"]
+size = Vector2(40, 768)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xbak0"]
+size = Vector2(340, 270)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3x28f"]
+size = Vector2(160, 230)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_l6q63"]
+size = Vector2(90, 150)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mmvbu"]
+size = Vector2(270, 240)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_weeiq"]
+size = Vector2(250, 210)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_uxocx"]
+size = Vector2(340, 270)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7nv0b"]
+size = Vector2(160, 230)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_o8oq8"]
+size = Vector2(90, 150)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sxt1d"]
+size = Vector2(270, 240)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2iuns"]
+size = Vector2(250, 210)
+
+[node name="Game" type="Node2D" unique_id=1921431361]
+y_sort_enabled = true
+script = ExtResource("5_game")
+
+[node name="Player" type="CharacterBody2D" parent="." unique_id=924564567]
+position = Vector2(640, 270)
+script = ExtResource("3_player")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Player" unique_id=480266266]
+texture_filter = 1
+scale = Vector2(0.27, 0.27)
+sprite_frames = SubResource("SpriteFrames_e1j6l")
+animation = &"idle"
+autoplay = "idle"
+offset = Vector2(0, -143)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=2051940975]
+shape = SubResource("CircleShape2D_player")
+
+[node name="Camera2D" type="Camera2D" parent="Player" unique_id=461166447]
+zoom = Vector2(2.1, 2.1)
+limit_left = 0
+limit_top = 0
+limit_right = 1280
+limit_bottom = 720
+position_smoothing_enabled = true
+position_smoothing_speed = 8.0
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=1420466145]
+
+[node name="HUD" type="Control" parent="UI" unique_id=1439636910]
+script = ExtResource("24_hud")
+layout_mode = 3
+anchors_preset = 0
+
+[node name="Menu" type="Panel" parent="UI" unique_id=862734635]
+visible = false
+offset_left = 366.0
+offset_top = 194.0
+offset_right = 786.0
+offset_bottom = 454.0
+
+[node name="Title" type="Label" parent="UI/Menu" unique_id=1792820622]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 18.0
+offset_right = 396.0
+offset_bottom = 54.0
+theme_override_font_sizes/font_size = 28
+text = "Titre"
+
+[node name="Desc" type="Label" parent="UI/Menu" unique_id=739288771]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 66.0
+offset_right = 396.0
+offset_bottom = 186.0
+text = "Description"
+autowrap_mode = 3
+
+[node name="CloseButton" type="Button" parent="UI/Menu" unique_id=720622566]
+layout_mode = 0
+offset_left = 150.0
+offset_top = 200.0
+offset_right = 270.0
+offset_bottom = 238.0
+text = "Fermer"
+
+[node name="ShopUI" type="Panel" parent="UI" unique_id=467620276]
+script = ExtResource("8_ir15t")
+category_order = PackedStringArray("armes", "casques", "plastrons", "jambieres", "bottes", "outils", "utilitaires")
+category_labels = PackedStringArray("Armes", "Casque", "Plastron", "Jambières", "Bottes", "Outils", "Utilitaires")
+
+[node name="AlchemistUI" type="Panel" parent="UI" unique_id=910000004]
+script = ExtResource("8_ir15t")
+manifest_path = "res://assets/generated/alchemist_items/manifest.json"
+store_title = "Alchimiste"
+category_order = PackedStringArray("potions", "oeufs", "runes", "utilitaires")
+category_labels = PackedStringArray("Potions", "Œufs", "Runes", "Utilitaires")
+
+[node name="MissionUI" type="Panel" parent="UI" unique_id=910000001]
+script = ExtResource("12_mission")
+
+[node name="MessengerUI" type="Panel" parent="UI" unique_id=910000002]
+script = ExtResource("13_msg")
+
+[node name="GuildUI" type="Panel" parent="UI" unique_id=910000003]
+script = ExtResource("14_guild")
+[connection signal="pressed" from="BoutonPersonnage" to="/root" method="_on_toggle_fiche"]
+
+[node name="BoutonPersonnage" type="Button" parent="UI" anchor_left="0.0" anchor_top="1.0" offset_left="1420.0" offset_top="-68.0" visible="true" size="Vector2(240, 68)"]
+text = "Personnage"
+layout_mode = 0
+
+[node name="Maps" type="Node2D" parent="." unique_id=7522048]
+script = ExtResource("10_bt5mj")
+
+[node name="Map1" type="Node2D" parent="Maps" unique_id=1719777745]
+
+[node name="Ground" type="TileMapLayer" parent="Maps/Map1" unique_id=1148788741]
+tile_map_data = PackedByteArray("AAAAAAAAAAAAAAAAAAABAAAAAAABAAAAAAACAAAAAAACAAAAAAADAAAAAAADAAAAAAAEAAAAAAAEAAAAAAAFAAAAAAAFAAAAAAAGAAAAAAAGAAAAAAAHAAAAAAAHAAAAAAAIAAAAAAAIAAAAAAAJAAAAAAAJAAAAAAAKAAAAAAAKAAAAAAALAAAAAAALAAAAAAAMAAAAAAAMAAAAAAANAAAAAAANAAAAAAAOAAAAAAAOAAAAAAAPAAAAAAAPAAAAAAAAAAEAAAAAAAEAAAABAAEAAAABAAEAAAACAAEAAAACAAEAAAADAAEAAAADAAEAAAAEAAEAAAAEAAEAAAAFAAEAAAAFAAEAAAAGAAEAAAAGAAEAAAAHAAEAAAAHAAEAAAAIAAEAAAAIAAEAAAAJAAEAAAAJAAEAAAAKAAEAAAAKAAEAAAALAAEAAAALAAEAAAAMAAEAAAAMAAEAAAANAAEAAAANAAEAAAAOAAEAAAAOAAEAAAAPAAEAAAAPAAEAAAAAAAIAAAAAAAIAAAABAAIAAAABAAIAAAACAAIAAAACAAIAAAADAAIAAAADAAIAAAAEAAIAAAAEAAIAAAAFAAIAAAAFAAIAAAAGAAIAAAAGAAIAAAAHAAIAAAAHAAIAAAAIAAIAAAAIAAIAAAAJAAIAAAAJAAIAAAAKAAIAAAAKAAIAAAALAAIAAAALAAIAAAAMAAIAAAAMAAIAAAANAAIAAAANAAIAAAAOAAIAAAAOAAIAAAAPAAIAAAAPAAIAAAAAAAMAAAAAAAMAAAABAAMAAAABAAMAAAACAAMAAAACAAMAAAADAAMAAAADAAMAAAAEAAMAAAAEAAMAAAAFAAMAAAAFAAMAAAAGAAMAAAAGAAMAAAAHAAMAAAAHAAMAAAAIAAMAAAAIAAMAAAAJAAMAAAAJAAMAAAAKAAMAAAAKAAMAAAALAAMAAAALAAMAAAAMAAMAAAAMAAMAAAAOAAMAAAAOAAMAAAAPAAMAAAAPAAMAAAAAAAQAAAAAAAQAAAABAAQAAAABAAQAAAACAAQAAAACAAQAAAADAAQAAAADAAQAAAAEAAQAAAAEAAQAAAAFAAQAAAAFAAQAAAAGAAQAAAAGAAQAAAAHAAQAAAAHAAQAAAAIAAQAAAAIAAQAAAAJAAQAAAAJAAQAAAAKAAQAAAAKAAQAAAALAAQAAAALAAQAAAAMAAQAAAAMAAQAAAANAAQAAAANAAQAAAAOAAQAAAAOAAQAAAAPAAQAAAAPAAQAAAAAAAUAAAAAAAUAAAABAAUAAAABAAUAAAACAAUAAAACAAUAAAADAAUAAAADAAUAAAAEAAUAAAAEAAUAAAAFAAUAAAAFAAUAAAAGAAUAAAAGAAUAAAAHAAUAAAAHAAUAAAAIAAUAAAAIAAUAAAAJAAUAAAAJAAUAAAAKAAUAAAAKAAUAAAALAAUAAAALAAUAAAAMAAUAAAAMAAUAAAANAAUAAAANAAUAAAAPAAUAAAAAAAYAAAAAAAYAAAAAAAYAAAABAAYAAAABAAYAAAACAAYAAAACAAYAAAADAAYAAAADAAYAAAAEAAYAAAAEAAYAAAAFAAYAAAAFAAYAAAAGAAYAAAAGAAYAAAAHAAYAAAAHAAYAAAAIAAYAAAAIAAYAAAAJAAYAAAAJAAYAAAAKAAYAAAAKAAYAAAALAAYAAAALAAYAAAAMAAYAAAAMAAYAAAANAAYAAAANAAYAAAAOAAYAAAAOAAQAAAAPAAYAAAAAAAcAAAAAAAcAAAAAAAcAAAABAAcAAAABAAcAAAACAAcAAAACAAcAAAADAAcAAAADAAcAAAAEAAcAAAAEAAcAAAAFAAcAAAAFAAcAAAAGAAcAAAAGAAcAAAAHAAcAAAAHAAcAAAAIAAcAAAAIAAcAAAAJAAcAAAAJAAcAAAAKAAcAAAAKAAcAAAALAAcAAAALAAcAAAAMAAcAAAAMAAcAAAANAAcAAAANAAcAAAAOAAcAAAAJAAcAAAAPAAcAAAAAAAcAAAAAAAgAAAAAAAgAAAABAAgAAAABAAgAAAACAAgAAAACAAgAAAADAAgAAAADAAgAAAAEAAgAAAAEAAgAAAAFAAgAAAAFAAgAAAAGAAgAAAAGAAgAAAAHAAgAAAAHAAgAAAAIAAgAAAAIAAgAAAAJAAgAAAAJAAgAAAAKAAgAAAAKAAgAAAALAAgAAAALAAgAAAAMAAgAAAAMAAgAAAANAAgAAAANAAgAAAAOAAgAAAAOAAgAAAAPAAgAAAAAAAYAAAANAAMAAAANAAMAAAAOAAUAAAAOAAQAAAA=")
+tile_set = SubResource("TileSet_p57ef")
+
+[node name="Walls" type="StaticBody2D" parent="Maps/Map1" unique_id=1978304404]
+
+[node name="WallTop" type="CollisionShape2D" parent="Maps/Map1/Walls" unique_id=15212568]
+position = Vector2(640, 30)
+shape = SubResource("RectangleShape2D_top")
+
+[node name="WallBottom" type="CollisionShape2D" parent="Maps/Map1/Walls" unique_id=6610454]
+position = Vector2(640, 692)
+shape = SubResource("RectangleShape2D_bottom")
+
+[node name="WallLeft" type="CollisionShape2D" parent="Maps/Map1/Walls" unique_id=1277915879]
+position = Vector2(26, 360)
+shape = SubResource("RectangleShape2D_left")
+
+[node name="WallRight" type="CollisionShape2D" parent="Maps/Map1/Walls" unique_id=756122429]
+position = Vector2(1254, 360)
+shape = SubResource("RectangleShape2D_right")
+
+[node name="HouseTL" type="CollisionShape2D" parent="Maps/Map1/Walls" unique_id=1470735532]
+position = Vector2(180, 105)
+shape = SubResource("RectangleShape2D_u5sy4")
+
+[node name="HouseThatched" type="CollisionShape2D" parent="Maps/Map1/Walls" unique_id=862415422]
+position = Vector2(395, 105)
+shape = SubResource("RectangleShape2D_gee14")
+
+[node name="Tavern" type="CollisionShape2D" parent="Maps/Map1/Walls" unique_id=49549732]
+position = Vector2(657, 140)
+shape = SubResource("RectangleShape2D_0tnpc")
+
+[node name="Lodge" type="CollisionShape2D" parent="Maps/Map1/Walls" unique_id=395160020]
+position = Vector2(750, 362)
+shape = SubResource("RectangleShape2D_vtaks")
+
+[node name="Alchemist" type="CollisionShape2D" parent="Maps/Map1/Walls" unique_id=1702897310]
+position = Vector2(220, 470)
+shape = SubResource("RectangleShape2D_kvpfn")
+
+[node name="Messagerie" type="CollisionShape2D" parent="Maps/Map1/Walls" unique_id=838648553]
+position = Vector2(647.5, 535)
+shape = SubResource("RectangleShape2D_dinhu")
+
+[node name="Guild" type="CollisionShape2D" parent="Maps/Map1/Walls" unique_id=2027194821]
+position = Vector2(1026, 490)
+shape = SubResource("RectangleShape2D_kvuet")
+
+[node name="Shop" type="Area2D" parent="Maps/Map1" unique_id=359952292 groups=["locations"]]
+position = Vector2(655, 130)
+script = ExtResource("4_location")
+location_name = "Shop"
+description = "Boutique générale du village. On y vend provisions, potions et équipement de base."
+
+[node name="Bg" type="ColorRect" parent="Maps/Map1/Shop" unique_id=2005713625]
+offset_left = -70.0
+offset_top = -22.0
+offset_right = 70.0
+offset_bottom = 22.0
+mouse_filter = 2
+color = Color(0.09, 0.07, 0.05, 0.6)
+
+[node name="Label" type="Label" parent="Maps/Map1/Shop" unique_id=705393745]
+offset_left = -70.0
+offset_top = -22.0
+offset_right = 70.0
+offset_bottom = 22.0
+theme_override_colors/font_color = Color(1, 0.94, 0.82, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 26
+text = "Shop"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Maps/Map1/Shop" unique_id=933560453]
+shape = SubResource("RectangleShape2D_marker")
+
+[node name="Mission" type="Area2D" parent="Maps/Map1" unique_id=1566609656 groups=["locations"]]
+position = Vector2(750, 350)
+script = ExtResource("4_location")
+location_name = "Mission"
+description = "Le tableau des missions : quêtes quotidiennes, hebdomadaires et voie de l'aventurier."
+
+[node name="Bg" type="ColorRect" parent="Maps/Map1/Mission" unique_id=1036090590]
+offset_left = -70.0
+offset_top = -22.0
+offset_right = 70.0
+offset_bottom = 22.0
+mouse_filter = 2
+color = Color(0.09, 0.07, 0.05, 0.6)
+
+[node name="Label" type="Label" parent="Maps/Map1/Mission" unique_id=1810647529]
+offset_left = -70.0
+offset_top = -22.0
+offset_right = 70.0
+offset_bottom = 22.0
+theme_override_colors/font_color = Color(1, 0.94, 0.82, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 26
+text = "Mission"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Maps/Map1/Mission" unique_id=26237661]
+shape = SubResource("RectangleShape2D_marker")
+
+[node name="Alchimiste" type="Area2D" parent="Maps/Map1" unique_id=1970294685 groups=["locations"]]
+position = Vector2(215, 470)
+script = ExtResource("4_location")
+location_name = "Alchimiste"
+description = "Atelier de l'alchimiste. Œufs, potions et clés rares."
+
+[node name="Bg" type="ColorRect" parent="Maps/Map1/Alchimiste" unique_id=19139852]
+offset_left = -70.0
+offset_top = -22.0
+offset_right = 70.0
+offset_bottom = 22.0
+mouse_filter = 2
+color = Color(0.09, 0.07, 0.05, 0.6)
+
+[node name="Label" type="Label" parent="Maps/Map1/Alchimiste" unique_id=1751347734]
+offset_left = -70.0
+offset_top = -22.0
+offset_right = 70.0
+offset_bottom = 22.0
+theme_override_colors/font_color = Color(1, 0.94, 0.82, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 26
+text = "Alchimiste"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Maps/Map1/Alchimiste" unique_id=795228447]
+shape = SubResource("RectangleShape2D_marker")
+
+[node name="Messagerie" type="Area2D" parent="Maps/Map1" unique_id=1082217577 groups=["locations"]]
+position = Vector2(655, 520)
+script = ExtResource("4_location")
+location_name = "Messagerie"
+description = "Messagerie du village. Envoi de courrier et avis de quêtes."
+
+[node name="Bg" type="ColorRect" parent="Maps/Map1/Messagerie" unique_id=516377362]
+offset_left = -70.0
+offset_top = -22.0
+offset_right = 70.0
+offset_bottom = 22.0
+mouse_filter = 2
+color = Color(0.09, 0.07, 0.05, 0.6)
+
+[node name="Label" type="Label" parent="Maps/Map1/Messagerie" unique_id=855275071]
+offset_left = -70.0
+offset_top = -22.0
+offset_right = 70.0
+offset_bottom = 22.0
+theme_override_colors/font_color = Color(1, 0.94, 0.82, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 26
+text = "Messagerie"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Maps/Map1/Messagerie" unique_id=458822908]
+shape = SubResource("RectangleShape2D_marker")
+
+[node name="Guild" type="Area2D" parent="Maps/Map1" unique_id=397993572 groups=["locations"]]
+position = Vector2(1070, 470)
+script = ExtResource("4_location")
+location_name = "Guild"
+description = "Guilde des aventuriers. Contrats, primes et recrutement."
+
+[node name="Bg" type="ColorRect" parent="Maps/Map1/Guild" unique_id=1480423109]
+offset_left = -70.0
+offset_top = -22.0
+offset_right = 70.0
+offset_bottom = 22.0
+mouse_filter = 2
+color = Color(0.09, 0.07, 0.05, 0.6)
+
+[node name="Label" type="Label" parent="Maps/Map1/Guild" unique_id=595412175]
+offset_left = -70.0
+offset_top = -22.0
+offset_right = 70.0
+offset_bottom = 22.0
+theme_override_colors/font_color = Color(1, 0.94, 0.82, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 26
+text = "Guild"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Maps/Map1/Guild" unique_id=852823263]
+shape = SubResource("RectangleShape2D_marker")
+
+[node name="NPC_House1" type="Sprite2D" parent="Maps/Map1" unique_id=1578419651]
+texture_filter = 1
+position = Vector2(205, 215)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("8_trtic")
+offset = Vector2(0, -48)
+
+[node name="NPC_House2" type="Sprite2D" parent="Maps/Map1" unique_id=1370116050]
+texture_filter = 1
+position = Vector2(400, 205)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("9_ir15t")
+offset = Vector2(0, -48)
+
+[node name="NPC_Shop" type="Sprite2D" parent="Maps/Map1" unique_id=1750756980]
+texture_filter = 1
+position = Vector2(665, 278)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("10_ca42v")
+offset = Vector2(0, -48)
+
+[node name="NPC_Menu" type="Sprite2D" parent="Maps/Map1" unique_id=61569656]
+texture_filter = 1
+position = Vector2(740, 452)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("11_rysoc")
+offset = Vector2(0, -48)
+
+[node name="NPC_Alchemist" type="Sprite2D" parent="Maps/Map1" unique_id=328207187]
+texture_filter = 1
+position = Vector2(245, 600)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("12_ssvqc")
+offset = Vector2(0, -48)
+
+[node name="NPC_Messagerie" type="Sprite2D" parent="Maps/Map1" unique_id=1456112378]
+texture_filter = 1
+position = Vector2(640, 632)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("13_264po")
+offset = Vector2(0, -48)
+
+[node name="NPC_Guild" type="Sprite2D" parent="Maps/Map1" unique_id=1193285146]
+texture_filter = 1
+position = Vector2(1010, 622)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("14_1kice")
+offset = Vector2(0, -48)
+
+[node name="ObeliskEst" type="Area2D" parent="Maps/Map1" unique_id=629511933 groups=["locations"]]
+position = Vector2(1140, 130)
+script = ExtResource("4_location")
+location_name = "Obelisk"
+description = "Obélisque de Téléportation. Voyagez entre les étages du hub."
+
+[node name="@CollisionShape2D@40" type="CollisionShape2D" parent="Maps/Map1/ObeliskEst" unique_id=427442095]
+shape = SubResource("RectangleShape2D_8ool0")
+
+[node name="Bg" type="ColorRect" parent="Maps/Map1/ObeliskEst" unique_id=736738072]
+offset_left = -70.0
+offset_top = -95.0
+offset_right = 70.0
+offset_bottom = -69.0
+mouse_filter = 2
+color = Color(0.09, 0.07, 0.05, 0.55)
+
+[node name="Label" type="Label" parent="Maps/Map1/ObeliskEst" unique_id=374387085]
+offset_left = -70.0
+offset_top = -95.0
+offset_right = 70.0
+offset_bottom = -69.0
+theme_override_colors/font_color = Color(1, 0.94, 0.82, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 16
+text = "Obélisque"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Map2" type="Node2D" parent="Maps" unique_id=682789452]
+visible = false
+
+[node name="Background" type="Sprite2D" parent="Maps/Map2" unique_id=727253879]
+z_index = -10
+texture_filter = 2
+position = Vector2(688, 384)
+texture = ExtResource("20_e1j6l")
+
+[node name="Walls" type="StaticBody2D" parent="Maps/Map2" unique_id=1650214248]
+
+[node name="Wall" type="CollisionShape2D" parent="Maps/Map2/Walls" unique_id=588378704]
+position = Vector2(688, 20)
+shape = SubResource("RectangleShape2D_suyxu")
+
+[node name="@CollisionShape2D@3" type="CollisionShape2D" parent="Maps/Map2/Walls" unique_id=1940134492]
+position = Vector2(688, 748)
+shape = SubResource("RectangleShape2D_sgl2t")
+
+[node name="@CollisionShape2D@4" type="CollisionShape2D" parent="Maps/Map2/Walls" unique_id=767198497]
+position = Vector2(20, 384)
+shape = SubResource("RectangleShape2D_qouja")
+
+[node name="@CollisionShape2D@5" type="CollisionShape2D" parent="Maps/Map2/Walls" unique_id=946163285]
+position = Vector2(1356, 384)
+shape = SubResource("RectangleShape2D_wljb1")
+
+[node name="@CollisionShape2D@6" type="CollisionShape2D" parent="Maps/Map2/Walls" unique_id=2146366625]
+position = Vector2(282, 184)
+shape = SubResource("RectangleShape2D_v2yb1")
+
+[node name="@CollisionShape2D@8" type="CollisionShape2D" parent="Maps/Map2/Walls" unique_id=1328410300]
+position = Vector2(695, 188)
+shape = SubResource("RectangleShape2D_js0lu")
+
+[node name="@CollisionShape2D@10" type="CollisionShape2D" parent="Maps/Map2/Walls" unique_id=1789969666]
+position = Vector2(1108, 150)
+shape = SubResource("RectangleShape2D_gxtfn")
+
+[node name="@CollisionShape2D@11" type="CollisionShape2D" parent="Maps/Map2/Walls" unique_id=27160980]
+position = Vector2(227, 515)
+shape = SubResource("RectangleShape2D_twgab")
+
+[node name="@CollisionShape2D@13" type="CollisionShape2D" parent="Maps/Map2/Walls" unique_id=991670090]
+position = Vector2(1156, 538)
+shape = SubResource("RectangleShape2D_02fa5")
+
+[node name="@CollisionShape2D@15" type="CollisionShape2D" parent="Maps/Map2/Walls" unique_id=909076330]
+position = Vector2(900, 120)
+shape = SubResource("RectangleShape2D_nepv3")
+
+[node name="Bibliotheque" type="Area2D" parent="Maps/Map2" unique_id=401405744 groups=["locations"]]
+position = Vector2(282, 184)
+script = ExtResource("4_location")
+location_name = "Bibliotheque"
+description = "La Grande Bibliothèque. Archives, livres et savoirs anciens."
+
+[node name="@CollisionShape2D@7" type="CollisionShape2D" parent="Maps/Map2/Bibliotheque" unique_id=4119735]
+shape = SubResource("RectangleShape2D_7025r")
+
+[node name="Bg" type="ColorRect" parent="Maps/Map2/Bibliotheque" unique_id=284510862]
+offset_left = -85.5
+offset_top = -160.0
+offset_right = 85.5
+offset_bottom = -134.0
+mouse_filter = 2
+color = Color(0.09, 0.07, 0.05, 0.55)
+
+[node name="Label" type="Label" parent="Maps/Map2/Bibliotheque" unique_id=1428787822]
+offset_left = -85.5
+offset_top = -160.0
+offset_right = 85.5
+offset_bottom = -134.0
+theme_override_colors/font_color = Color(1, 0.94, 0.82, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 16
+text = "Grande Bibliothèque"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Banque Royale" type="Area2D" parent="Maps/Map2" unique_id=1257586742 groups=["locations"]]
+position = Vector2(695, 188)
+script = ExtResource("4_location")
+location_name = "Banque Royale"
+description = "La Banque Royale. Coffres-forts, dépôt d'or et services financiers."
+
+[node name="@CollisionShape2D@9" type="CollisionShape2D" parent="Maps/Map2/Banque Royale" unique_id=765911704]
+shape = SubResource("RectangleShape2D_m4url")
+
+[node name="Bg" type="ColorRect" parent="Maps/Map2/Banque Royale" unique_id=1090635426]
+offset_left = -70.0
+offset_top = -155.0
+offset_right = 70.0
+offset_bottom = -129.0
+mouse_filter = 2
+color = Color(0.09, 0.07, 0.05, 0.55)
+
+[node name="Label" type="Label" parent="Maps/Map2/Banque Royale" unique_id=2139831610]
+offset_left = -70.0
+offset_top = -155.0
+offset_right = 70.0
+offset_bottom = -129.0
+theme_override_colors/font_color = Color(1, 0.94, 0.82, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 16
+text = "Banque Royale"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Obelisk" type="Area2D" parent="Maps/Map2" unique_id=2085181497 groups=["locations"]]
+position = Vector2(227, 515)
+script = ExtResource("4_location")
+location_name = "Obelisk"
+description = "Obélisque de Téléportation. Voyagez entre les étages du hub."
+
+[node name="@CollisionShape2D@12" type="CollisionShape2D" parent="Maps/Map2/Obelisk" unique_id=471329890]
+shape = SubResource("RectangleShape2D_8ool0")
+
+[node name="Bg" type="ColorRect" parent="Maps/Map2/Obelisk" unique_id=816125560]
+offset_left = -70.0
+offset_top = -95.0
+offset_right = 70.0
+offset_bottom = -69.0
+mouse_filter = 2
+color = Color(0.09, 0.07, 0.05, 0.55)
+
+[node name="Label" type="Label" parent="Maps/Map2/Obelisk" unique_id=1357793779]
+offset_left = -70.0
+offset_top = -95.0
+offset_right = 70.0
+offset_bottom = -69.0
+theme_override_colors/font_color = Color(1, 0.94, 0.82, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 16
+text = "Obélisque"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Statue de Divinite" type="Area2D" parent="Maps/Map2" unique_id=711060029 groups=["locations"]]
+position = Vector2(1156, 538)
+script = ExtResource("4_location")
+location_name = "Statue de Divinite"
+description = "La Statue de Divinité. Priez pour recevoir des bénédictions."
+
+[node name="@CollisionShape2D@14" type="CollisionShape2D" parent="Maps/Map2/Statue de Divinite" unique_id=75784463]
+shape = SubResource("RectangleShape2D_pr1ej")
+
+[node name="Bg" type="ColorRect" parent="Maps/Map2/Statue de Divinite" unique_id=1051294330]
+offset_left = -81.0
+offset_top = -110.0
+offset_right = 81.0
+offset_bottom = -84.0
+mouse_filter = 2
+color = Color(0.09, 0.07, 0.05, 0.55)
+
+[node name="Label" type="Label" parent="Maps/Map2/Statue de Divinite" unique_id=455210716]
+offset_left = -81.0
+offset_top = -110.0
+offset_right = 81.0
+offset_bottom = -84.0
+theme_override_colors/font_color = Color(1, 0.94, 0.82, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 16
+text = "Statue de Divinité"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Map3" type="Node2D" parent="Maps" unique_id=1156590096]
+visible = false
+
+[node name="Background" type="Sprite2D" parent="Maps/Map3" unique_id=1565499511]
+z_index = -10
+texture_filter = 2
+position = Vector2(688, 384)
+texture = ExtResource("22_bhx41")
+
+[node name="Walls" type="StaticBody2D" parent="Maps/Map3" unique_id=558919964]
+
+[node name="Wall" type="CollisionShape2D" parent="Maps/Map3/Walls" unique_id=17598415]
+position = Vector2(688, 20)
+shape = SubResource("RectangleShape2D_0sl42")
+
+[node name="@CollisionShape2D@17" type="CollisionShape2D" parent="Maps/Map3/Walls" unique_id=138316353]
+position = Vector2(688, 748)
+shape = SubResource("RectangleShape2D_oaba0")
+
+[node name="@CollisionShape2D@18" type="CollisionShape2D" parent="Maps/Map3/Walls" unique_id=1262854593]
+position = Vector2(20, 384)
+shape = SubResource("RectangleShape2D_458eo")
+
+[node name="@CollisionShape2D@19" type="CollisionShape2D" parent="Maps/Map3/Walls" unique_id=1450236281]
+position = Vector2(1356, 384)
+shape = SubResource("RectangleShape2D_h3rex")
+
+[node name="@CollisionShape2D@20" type="CollisionShape2D" parent="Maps/Map3/Walls" unique_id=1373059003]
+position = Vector2(255, 196)
+shape = SubResource("RectangleShape2D_fedci")
+
+[node name="@CollisionShape2D@22" type="CollisionShape2D" parent="Maps/Map3/Walls" unique_id=1197533875]
+position = Vector2(729, 173)
+shape = SubResource("RectangleShape2D_8qswn")
+
+[node name="@CollisionShape2D@24" type="CollisionShape2D" parent="Maps/Map3/Walls" unique_id=1171074431]
+position = Vector2(1172, 220)
+shape = SubResource("RectangleShape2D_rm0al")
+
+[node name="@CollisionShape2D@26" type="CollisionShape2D" parent="Maps/Map3/Walls" unique_id=350091934]
+position = Vector2(195, 532)
+shape = SubResource("RectangleShape2D_i4re6")
+
+[node name="@CollisionShape2D@28" type="CollisionShape2D" parent="Maps/Map3/Walls" unique_id=1525783030]
+position = Vector2(1200, 557)
+shape = SubResource("RectangleShape2D_pf7vy")
+
+[node name="@CollisionShape2D@30" type="CollisionShape2D" parent="Maps/Map3/Walls" unique_id=1549857599]
+position = Vector2(950, 130)
+shape = SubResource("RectangleShape2D_o8ni1")
+
+[node name="Marche Noir" type="Area2D" parent="Maps/Map3" unique_id=1130543895 groups=["locations"]]
+position = Vector2(255, 196)
+script = ExtResource("4_location")
+location_name = "Marche Noir"
+description = "Le Marché Noir. Objets rares et marchandises hors des boutiques officielles."
+
+[node name="@CollisionShape2D@21" type="CollisionShape2D" parent="Maps/Map3/Marche Noir" unique_id=1162784382]
+shape = SubResource("RectangleShape2D_3hbvx")
+
+[node name="Bg" type="ColorRect" parent="Maps/Map3/Marche Noir" unique_id=696115509]
+offset_left = -70.0
+offset_top = -125.0
+offset_right = 70.0
+offset_bottom = -99.0
+mouse_filter = 2
+color = Color(0.09, 0.07, 0.05, 0.55)
+
+[node name="Label" type="Label" parent="Maps/Map3/Marche Noir" unique_id=302735524]
+offset_left = -70.0
+offset_top = -125.0
+offset_right = 70.0
+offset_bottom = -99.0
+theme_override_colors/font_color = Color(1, 0.94, 0.82, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 16
+text = "Marché Noir"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Obelisk" type="Area2D" parent="Maps/Map3" unique_id=641963782 groups=["locations"]]
+position = Vector2(729, 173)
+script = ExtResource("4_location")
+location_name = "Obelisk"
+description = "Obélisque de Téléportation. Voyagez entre les étages du hub."
+
+[node name="@CollisionShape2D@23" type="CollisionShape2D" parent="Maps/Map3/Obelisk" unique_id=1127137346]
+shape = SubResource("RectangleShape2D_q8j3a")
+
+[node name="Bg" type="ColorRect" parent="Maps/Map3/Obelisk" unique_id=382408733]
+offset_left = -70.0
+offset_top = -105.0
+offset_right = 70.0
+offset_bottom = -79.0
+mouse_filter = 2
+color = Color(0.09, 0.07, 0.05, 0.55)
+
+[node name="Label" type="Label" parent="Maps/Map3/Obelisk" unique_id=944529708]
+offset_left = -70.0
+offset_top = -105.0
+offset_right = 70.0
+offset_bottom = -79.0
+theme_override_colors/font_color = Color(1, 0.94, 0.82, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 16
+text = "Obélisque"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Autel d\'Invocation" type="Area2D" parent="Maps/Map3" unique_id=1692960651 groups=["locations"]]
+position = Vector2(1172, 220)
+script = ExtResource("4_location")
+location_name = "Autel d'Invocation"
+description = "L'Autel d'Invocation. Invoquez des alliés et des créatures."
+
+[node name="@CollisionShape2D@25" type="CollisionShape2D" parent="Maps/Map3/Autel d\'Invocation" unique_id=1693606836]
+shape = SubResource("RectangleShape2D_ms3bu")
+
+[node name="Bg" type="ColorRect" parent="Maps/Map3/Autel d\'Invocation" unique_id=643934460]
+offset_left = -81.0
+offset_top = -155.0
+offset_right = 81.0
+offset_bottom = -129.0
+mouse_filter = 2
+color = Color(0.09, 0.07, 0.05, 0.55)
+
+[node name="Label" type="Label" parent="Maps/Map3/Autel d\'Invocation" unique_id=331550212]
+offset_left = -81.0
+offset_top = -155.0
+offset_right = 81.0
+offset_bottom = -129.0
+theme_override_colors/font_color = Color(1, 0.94, 0.82, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 16
+text = "Autel d'Invocation"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Etage Oublie" type="Area2D" parent="Maps/Map3" unique_id=786176041 groups=["locations"]]
+position = Vector2(195, 532)
+script = ExtResource("4_location")
+location_name = "Etage Oublie"
+description = "L'Étage Oublié. Un étage de la tour plongé dans l'ombre depuis des siècles."
+
+[node name="@CollisionShape2D@27" type="CollisionShape2D" parent="Maps/Map3/Etage Oublie" unique_id=1837965795]
+shape = SubResource("RectangleShape2D_7ixpq")
+
+[node name="Bg" type="ColorRect" parent="Maps/Map3/Etage Oublie" unique_id=833758902]
+offset_left = -70.0
+offset_top = -125.0
+offset_right = 70.0
+offset_bottom = -99.0
+mouse_filter = 2
+color = Color(0.09, 0.07, 0.05, 0.55)
+
+[node name="Label" type="Label" parent="Maps/Map3/Etage Oublie" unique_id=1427938487]
+offset_left = -70.0
+offset_top = -125.0
+offset_right = 70.0
+offset_bottom = -99.0
+theme_override_colors/font_color = Color(1, 0.94, 0.82, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 16
+text = "Étage Oublié"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Classement" type="Area2D" parent="Maps/Map3" unique_id=237251896 groups=["locations"]]
+position = Vector2(1200, 557)
+script = ExtResource("4_location")
+location_name = "Classement"
+description = "Le Classement. Les aventuriers les plus redoutables du royaume."
+
+[node name="@CollisionShape2D@29" type="CollisionShape2D" parent="Maps/Map3/Classement" unique_id=370415273]
+shape = SubResource("RectangleShape2D_bk1p3")
+
+[node name="Bg" type="ColorRect" parent="Maps/Map3/Classement" unique_id=4535310]
+offset_left = -70.0
+offset_top = -110.0
+offset_right = 70.0
+offset_bottom = -84.0
+mouse_filter = 2
+color = Color(0.09, 0.07, 0.05, 0.55)
+
+[node name="Label" type="Label" parent="Maps/Map3/Classement" unique_id=122720817]
+offset_left = -70.0
+offset_top = -110.0
+offset_right = 70.0
+offset_bottom = -84.0
+theme_override_colors/font_color = Color(1, 0.94, 0.82, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 16
+text = "Classement"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Map4" type="Node2D" parent="Maps" unique_id=1373957682]
+visible = false
+
+[node name="Background" type="Sprite2D" parent="Maps/Map4" unique_id=1143628851]
+z_index = -10
+texture_filter = 2
+position = Vector2(688, 384)
+texture = ExtResource("23_qnb83")
+
+[node name="Walls" type="StaticBody2D" parent="Maps/Map4" unique_id=318667905]
+
+[node name="Wall" type="CollisionShape2D" parent="Maps/Map4/Walls" unique_id=1354762461]
+position = Vector2(688, 20)
+shape = SubResource("RectangleShape2D_yd4ix")
+
+[node name="@CollisionShape2D@32" type="CollisionShape2D" parent="Maps/Map4/Walls" unique_id=998581762]
+position = Vector2(688, 748)
+shape = SubResource("RectangleShape2D_66xif")
+
+[node name="@CollisionShape2D@33" type="CollisionShape2D" parent="Maps/Map4/Walls" unique_id=1257461538]
+position = Vector2(20, 384)
+shape = SubResource("RectangleShape2D_bnuda")
+
+[node name="@CollisionShape2D@34" type="CollisionShape2D" parent="Maps/Map4/Walls" unique_id=149558064]
+position = Vector2(1356, 384)
+shape = SubResource("RectangleShape2D_0rmfi")
+
+[node name="@CollisionShape2D@35" type="CollisionShape2D" parent="Maps/Map4/Walls" unique_id=681449699]
+position = Vector2(330, 223)
+shape = SubResource("RectangleShape2D_xbak0")
+
+[node name="@CollisionShape2D@37" type="CollisionShape2D" parent="Maps/Map4/Walls" unique_id=1741871090]
+position = Vector2(206, 499)
+shape = SubResource("RectangleShape2D_3x28f")
+
+[node name="@CollisionShape2D@39" type="CollisionShape2D" parent="Maps/Map4/Walls" unique_id=1563145852]
+position = Vector2(709, 230)
+shape = SubResource("RectangleShape2D_l6q63")
+
+[node name="@CollisionShape2D@41" type="CollisionShape2D" parent="Maps/Map4/Walls" unique_id=571372163]
+position = Vector2(1135, 223)
+shape = SubResource("RectangleShape2D_mmvbu")
+
+[node name="@CollisionShape2D@43" type="CollisionShape2D" parent="Maps/Map4/Walls" unique_id=2064521376]
+position = Vector2(1197, 507)
+shape = SubResource("RectangleShape2D_weeiq")
+
+[node name="Academie des Tacticiens" type="Area2D" parent="Maps/Map4" unique_id=1823794085 groups=["locations"]]
+position = Vector2(330, 223)
+script = ExtResource("4_location")
+location_name = "Academie des Tacticiens"
+description = "L'Académie des Tacticiens. Entraînez votre équipe et apprenez la stratégie."
+
+[node name="@CollisionShape2D@36" type="CollisionShape2D" parent="Maps/Map4/Academie des Tacticiens" unique_id=2118402105]
+shape = SubResource("RectangleShape2D_uxocx")
+
+[node name="Bg" type="ColorRect" parent="Maps/Map4/Academie des Tacticiens" unique_id=619617417]
+offset_left = -103.5
+offset_top = -165.0
+offset_right = 103.5
+offset_bottom = -139.0
+mouse_filter = 2
+color = Color(0.09, 0.07, 0.05, 0.55)
+
+[node name="Label" type="Label" parent="Maps/Map4/Academie des Tacticiens" unique_id=1428414051]
+offset_left = -103.5
+offset_top = -165.0
+offset_right = 103.5
+offset_bottom = -139.0
+theme_override_colors/font_color = Color(1, 0.94, 0.82, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 16
+text = "Académie des Tacticiens"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Tour des Defis" type="Area2D" parent="Maps/Map4" unique_id=691456951 groups=["locations"]]
+position = Vector2(206, 499)
+script = ExtResource("4_location")
+location_name = "Tour des Defis"
+description = "La Tour des Défis. Affrontez des vagues d'ennemis de plus en plus redoutables."
+
+[node name="@CollisionShape2D@38" type="CollisionShape2D" parent="Maps/Map4/Tour des Defis" unique_id=803853439]
+shape = SubResource("RectangleShape2D_7nv0b")
+
+[node name="Bg" type="ColorRect" parent="Maps/Map4/Tour des Defis" unique_id=2005214947]
+offset_left = -70.0
+offset_top = -145.0
+offset_right = 70.0
+offset_bottom = -119.0
+mouse_filter = 2
+color = Color(0.09, 0.07, 0.05, 0.55)
+
+[node name="Label" type="Label" parent="Maps/Map4/Tour des Defis" unique_id=1164987307]
+offset_left = -70.0
+offset_top = -145.0
+offset_right = 70.0
+offset_bottom = -119.0
+theme_override_colors/font_color = Color(1, 0.94, 0.82, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 16
+text = "Tour des Défis"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Obelisk" type="Area2D" parent="Maps/Map4" unique_id=1399859319 groups=["locations"]]
+position = Vector2(709, 230)
+script = ExtResource("4_location")
+location_name = "Obelisk"
+description = "Obélisque de Téléportation. Voyagez entre les étages du hub."
+
+[node name="@CollisionShape2D@40" type="CollisionShape2D" parent="Maps/Map4/Obelisk" unique_id=916488020]
+shape = SubResource("RectangleShape2D_o8oq8")
+
+[node name="Bg" type="ColorRect" parent="Maps/Map4/Obelisk" unique_id=469455031]
+offset_left = -70.0
+offset_top = -105.0
+offset_right = 70.0
+offset_bottom = -79.0
+mouse_filter = 2
+color = Color(0.09, 0.07, 0.05, 0.55)
+
+[node name="Label" type="Label" parent="Maps/Map4/Obelisk" unique_id=492315860]
+offset_left = -70.0
+offset_top = -105.0
+offset_right = 70.0
+offset_bottom = -79.0
+theme_override_colors/font_color = Color(1, 0.94, 0.82, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 16
+text = "Obélisque"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Comptoir des Recyclages" type="Area2D" parent="Maps/Map4" unique_id=1880322625 groups=["locations"]]
+position = Vector2(1135, 223)
+script = ExtResource("4_location")
+location_name = "Comptoir des Recyclages"
+description = "Le Comptoir des Recyclages. Transformez l'équipement inutile en ressources."
+
+[node name="@CollisionShape2D@42" type="CollisionShape2D" parent="Maps/Map4/Comptoir des Recyclages" unique_id=1055896827]
+shape = SubResource("RectangleShape2D_sxt1d")
+
+[node name="Bg" type="ColorRect" parent="Maps/Map4/Comptoir des Recyclages" unique_id=387650646]
+offset_left = -103.5
+offset_top = -150.0
+offset_right = 103.5
+offset_bottom = -124.0
+mouse_filter = 2
+color = Color(0.09, 0.07, 0.05, 0.55)
+
+[node name="Label" type="Label" parent="Maps/Map4/Comptoir des Recyclages" unique_id=138121322]
+offset_left = -103.5
+offset_top = -150.0
+offset_right = 103.5
+offset_bottom = -124.0
+theme_override_colors/font_color = Color(1, 0.94, 0.82, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 16
+text = "Comptoir des Recyclages"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Bourse des Echanges" type="Area2D" parent="Maps/Map4" unique_id=2109547664 groups=["locations"]]
+position = Vector2(1197, 507)
+script = ExtResource("4_location")
+location_name = "Bourse des Echanges"
+description = "La Bourse des Échanges. Le commerce de ressources entre aventuriers."
+
+[node name="@CollisionShape2D@44" type="CollisionShape2D" parent="Maps/Map4/Bourse des Echanges" unique_id=2130604098]
+shape = SubResource("RectangleShape2D_2iuns")
+
+[node name="Bg" type="ColorRect" parent="Maps/Map4/Bourse des Echanges" unique_id=2080487102]
+offset_left = -85.5
+offset_top = -135.0
+offset_right = 85.5
+offset_bottom = -109.0
+mouse_filter = 2
+color = Color(0.09, 0.07, 0.05, 0.55)
+
+[node name="Label" type="Label" parent="Maps/Map4/Bourse des Echanges" unique_id=177001866]
+offset_left = -85.5
+offset_top = -135.0
+offset_right = 85.5
+offset_bottom = -109.0
+theme_override_colors/font_color = Color(1, 0.94, 0.82, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 16
+text = "Bourse des Échanges"
+horizontal_alignment = 1
+vertical_alignment = 1
